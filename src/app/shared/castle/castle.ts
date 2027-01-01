@@ -5,6 +5,5 @@ import { Component } from '@angular/core';
   selector: 'app-castle',
   templateUrl: './castle.svg',
   styleUrl: './castle.scss',
-  host: { class: 'hatch' },
 })
 export class Castle {}

@@ -5,7 +5,6 @@ import { Texture } from '../../data/models/texture';
   selector: 'app-item-card',
   templateUrl: './item-card.html',
   styleUrl: './item-card.scss',
-  host: { class: 'card' },
 })
 export class ItemCard {
   readonly name = input.required<string>();
