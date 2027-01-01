@@ -9,11 +9,14 @@
   background-color: var(--bone);
 }
 
+// 1px taller than the box, which overflow: hidden trims. When scaling lands on a
+// fraction of a pixel this stops a sliver of sky showing beneath the ground.
 svg {
   position: absolute;
-  inset: 0;
+  top: 0;
+  left: 0;
   width: 100%;
-  height: 100%;
+  height: calc(100% + 1px);
 }
 
 .ink {

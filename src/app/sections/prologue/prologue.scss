@@ -3,12 +3,10 @@
   flex-direction: column;
 }
 
-// The castle brings its own sky and shape; the prologue only adds the rule beneath it.
-.scene {
-  border-bottom: 3px solid var(--ink);
-}
-
+// The rule between castle and text sits on the text, not the castle, so the castle's
+// overflow trim happens at its true bottom edge.
 .body {
+  border-top: 3px solid var(--ink);
   display: flex;
   flex-direction: column;
   gap: 16px;
