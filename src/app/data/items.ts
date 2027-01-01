@@ -1,4 +1,4 @@
-import { Item } from './models';
+import { Item } from './models/item';
 
 // Skills shown as inventory items. The glyph is the short label stamped on the card.
 export const ITEMS: Item[] = [

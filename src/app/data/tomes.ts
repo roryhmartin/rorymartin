@@ -1,4 +1,4 @@
-import { Tome } from './models';
+import { Tome } from './models/tome';
 
 // Qualifications, newest first.
 export const TOMES: Tome[] = [

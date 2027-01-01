@@ -1,4 +1,4 @@
-import { Job } from './models';
+import { Job } from './models/job';
 
 // Newest first. Add a job by adding an object to the top of this list.
 export const JOBS: Job[] = [

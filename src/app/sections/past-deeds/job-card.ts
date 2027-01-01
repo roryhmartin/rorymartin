@@ -1,5 +1,5 @@
 import { Component, computed, input, signal } from '@angular/core';
-import { Job } from '../../data/models';
+import { Job } from '../../data/models/job';
 
 @Component({
   selector: 'app-job-card',

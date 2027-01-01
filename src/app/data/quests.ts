@@ -1,4 +1,4 @@
-import { Quest } from './models';
+import { Quest } from './models/quest';
 
 // Side projects. Add an href to make a card link somewhere.
 export const QUESTS: Quest[] = [
