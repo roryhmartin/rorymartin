@@ -9,12 +9,16 @@ export const JOBS: Job[] = [
     title: 'Software Developer',
     texture: 'hatch-dense',
     intro:
-      'You are half of the team bringing NCCIS, the National Client Caseload Information System, in house.',
+      'You hold the line on the Submit Learner Data team, working full stack, from the SQL Server databases to the Razor views, on the services colleges and training providers use to send in their learner records.',
     points: [
-      'Works in a Clean Architecture codebase using CQRS.',
-      'Ships through Azure DevOps with a team that reviews every change.',
+      'Builds and maintains data collection services, including NCCIS.',
+      'Built data endpoints designed to be extended and maintained without rewrites.',
+      'Designs the SQL Server databases and writes the queries behind them.',
+      'Builds the user interface with ASP.NET MVC and Razor views.',
+      'Writes NUnit tests for the validation rules that check learner data as it arrives.',
+      'Works in a Clean Architecture codebase and ships through Azure DevOps.',
     ],
-    skills: ['C#', '.NET', 'CQRS', 'EF Core', 'Service Fabric', 'Azure DevOps'],
+    skills: ['C#', '.NET', 'ASP.NET MVC', 'Razor', 'REST APIs', 'SQL Server', 'EF Core'],
   },
   {
     id: 'mhr',
