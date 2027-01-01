@@ -35,8 +35,7 @@ const FACES: Record<DieFace, number[][]> = {
   ],
 };
 
-// Draws a die face. Where it is used decides how screen readers treat it
-// (aria-hidden when decorative, role="img" and aria-label when it matters).
+// Screen reader attributes are set where the die is used, not here.
 @Component({
   selector: 'app-die',
   templateUrl: './die.html',
@@ -45,6 +44,5 @@ const FACES: Record<DieFace, number[][]> = {
 export class Die {
   readonly face = input.required<DieFace>();
 
-  // Recalculates whenever face changes.
   protected readonly grid = computed(() => FACES[this.face()]);
 }

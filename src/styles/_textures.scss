@@ -1,8 +1,4 @@
-// Ink textures drawn in CSS. Lines are ink by default;
-// set --texture: var(--bone) (or add .texture-bone) to use them on ink.
-
-// --line-colour is the colour each texture draws with: --texture if it has been
-// set, otherwise ink. (The second value in var() is the fallback.)
+// Lines are ink unless --texture is set (or .texture-bone is added) for use on ink.
 .hatch,
 .hatch-dense,
 .crosshatch,

@@ -18,7 +18,6 @@ const NUMERALS = [
   { value: 1, numeral: 'I' },
 ];
 
-// Turns a year into Roman numerals, e.g. 2027 into MMXXVII.
 // Take the biggest numeral that fits, subtract its value, and repeat until nothing is left:
 // 2027 → M (1027 left) → M (27 left) → X (17 left) → X (7 left) → V (2 left) → I → I
 export function toRoman(year: number): string {

@@ -4,7 +4,6 @@
   <ul class="quests">
     @for (quest of quests; track quest.name) {
       <li>
-        <!-- Quests with a link become a clickable card; the rest are plain cards. -->
         @if (quest.href) {
           <a class="card quest quest-link" [href]="quest.href" target="_blank" rel="noopener">
             <app-quest-card [quest]="quest" />

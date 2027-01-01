@@ -1,8 +1,7 @@
 import { Service } from '@angular/core';
 import { DieFace } from '../data/models/die-face';
 
-// Rolls dice. The only place in the app that uses Math.random, so anything that
-// rolls can be given a fake DiceService in tests with predictable results.
+// The only place that uses Math.random, so tests can swap in a fake with fixed rolls.
 @Service()
 export class DiceService {
   roll(): DieFace {

@@ -1,4 +1,3 @@
-// The card measures its own width: emblem beside the text when wide, above it when narrow.
 :host {
   display: block;
   container: boss / inline-size;
@@ -82,8 +81,6 @@
   --die-size: 48px;
 }
 
-// How long the die tumbles after a roll. When it finishes, the browser fires
-// animationend and the template removes this class.
 .tumbling {
   animation: tumble 0.5s ease;
 }

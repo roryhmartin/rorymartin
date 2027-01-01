@@ -1,6 +1,5 @@
 import { Texture } from './texture';
 
-// A project card in Side Quests.
 export interface Quest {
   name: string;
   description: string;

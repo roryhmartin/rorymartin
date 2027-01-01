@@ -11,14 +11,10 @@ import { Die } from '../../shared/die/die';
   styleUrl: './boss.scss',
 })
 export class Boss {
-  // Handed in by Angular's dependency injection, so tests can swap in a fake.
   private readonly dice = inject(DiceService);
 
   protected readonly face = signal<DieFace>(6);
   protected readonly fact = signal('');
-
-  // True while the die's tumble animation plays. The template sets it back to
-  // false when the browser reports the animation has ended.
   protected readonly rolling = signal(false);
 
   protected roll(): void {

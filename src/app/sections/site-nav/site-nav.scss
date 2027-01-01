@@ -17,7 +17,6 @@ a {
   text-decoration: none;
 }
 
-// Logo home link: 40px logo inside a 44px touch target.
 .mark {
   display: inline-flex;
   align-items: center;
@@ -49,7 +48,6 @@ a {
   color: var(--dim);
 }
 
-// Phones: links in a tidy 2 by 2 grid, and drop the decorative page note.
 @media (max-width: 560px) {
   .links {
     display: grid;

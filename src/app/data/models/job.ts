@@ -1,6 +1,5 @@
 import { Texture } from './texture';
 
-// A job card in Past Deeds.
 export interface Job {
   id: string;
   org: string;

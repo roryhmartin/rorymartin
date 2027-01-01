@@ -1,7 +1,6 @@
 import { Component, input } from '@angular/core';
 import { Texture } from '../../data/models/texture';
 
-// An inventory item: a glyph stamped on a textured plate, with its name and flavour text.
 @Component({
   selector: 'app-item-card',
   templateUrl: './item-card.html',

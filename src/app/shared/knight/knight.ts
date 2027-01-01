@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 
-// The character portrait. The template is the hand-drawn SVG itself, inlined into the page.
+// The template is the SVG drawing itself.
 @Component({
   selector: 'app-knight',
   templateUrl: './knight.svg',

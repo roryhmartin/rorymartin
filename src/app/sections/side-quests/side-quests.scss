@@ -4,7 +4,6 @@ section {
   gap: 28px;
 }
 
-// 220px columns: four across on desktop, two on tablets, one on phones.
 // The 5px padding leaves room for each card's outer rule.
 .quests {
   display: grid;
@@ -25,7 +24,6 @@ section {
   text-decoration: none;
 }
 
-// Linked cards: a bone ring outside the card's ink rule, on hover and keyboard focus alike.
 .quest-link {
   &:hover,
   &:focus-visible {

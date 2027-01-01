@@ -23,8 +23,6 @@
   border-bottom: 3px solid var(--ink);
 }
 
-// When the card is stacked full width, put the portrait beside the traits instead of above.
-// A container query reacts to the card's own width, not the screen's.
 @container character (min-width: 560px) {
   .layout {
     display: grid;

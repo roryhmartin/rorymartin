@@ -1,6 +1,5 @@
 import { Item } from './models/item';
 
-// Skills shown as inventory items. The glyph is the short label stamped on the card.
 export const ITEMS: Item[] = [
   { name: 'C#', glyph: 'C#', flavour: 'A trusty blade.', texture: 'hatch' },
   { name: '.NET', glyph: '.N', flavour: 'Armour for any quest.', texture: 'stipple' },
