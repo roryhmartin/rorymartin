@@ -1,0 +1,12 @@
+<section id="inventory" aria-labelledby="inventory-heading">
+  <app-chapter-heading headingId="inventory-heading">II · Inventory</app-chapter-heading>
+
+  <ul class="items">
+    @for (item of items; track item.name) {
+      <li>
+        <app-item-card [name]="item.name" [glyph]="item.glyph" [flavour]="item.flavour"
+          [texture]="item.texture" />
+      </li>
+    }
+  </ul>
+</section>

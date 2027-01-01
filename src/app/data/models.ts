@@ -13,6 +13,13 @@ export interface Job {
   skills: string[];
 }
 
+export interface Item {
+  name: string;
+  glyph: string;
+  flavour: string;
+  texture: Texture;
+}
+
 export interface Tome {
   name: string;
   where: string;
