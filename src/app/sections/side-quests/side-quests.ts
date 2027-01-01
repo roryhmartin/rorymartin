@@ -1,11 +1,11 @@
-import { NgTemplateOutlet } from '@angular/common';
 import { Component } from '@angular/core';
 import { QUESTS } from '../../data/quests';
 import { ChapterHeading } from '../../shared/chapter-heading/chapter-heading';
+import { QuestCard } from './quest-card';
 
 @Component({
   selector: 'app-side-quests',
-  imports: [ChapterHeading, NgTemplateOutlet],
+  imports: [ChapterHeading, QuestCard],
   templateUrl: './side-quests.html',
   styleUrl: './side-quests.scss',
 })

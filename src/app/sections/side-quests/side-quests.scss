@@ -22,47 +22,14 @@ section {
 .quest {
   display: flex;
   flex: 1;
-  flex-direction: column;
   text-decoration: none;
 }
 
-// Linked cards: underline the name on hover, and a bone ring outside the card's ink rule on focus.
+// Linked cards: a bone ring outside the card's ink rule, on hover and keyboard focus alike.
 .quest-link {
-  &:hover .name {
-    text-decoration: underline;
-    text-decoration-thickness: 2px;
-  }
-
+  &:hover,
   &:focus-visible {
     outline: 3px solid var(--bone);
     outline-offset: 8px;
   }
-}
-
-.plate {
-  height: 80px;
-  border-bottom: 3px solid var(--ink);
-}
-
-.body {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  gap: 8px;
-  padding: 18px;
-
-  p {
-    margin: 0;
-    line-height: 1.55;
-  }
-}
-
-.name {
-  font-size: 28px;
-  line-height: 1;
-}
-
-.stack {
-  margin-top: auto;
-  font-size: 15px;
 }
