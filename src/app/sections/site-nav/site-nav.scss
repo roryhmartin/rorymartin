@@ -43,16 +43,22 @@ a {
   }
 }
 
+.page-note {
+  font-size: 15px;
+  color: var(--dim);
+}
+
 @media (max-width: 560px) {
-  // Links drop below the logo and colour toggle, which share the top row.
   .links {
-    order: 1;
     display: grid;
     grid-template-columns: 1fr 1fr;
     width: 100%;
     gap: 0 16px;
   }
 
+  .page-note {
+    display: none;
+  }
 }
 
 // Off screen until a keyboard user tabs to it.
