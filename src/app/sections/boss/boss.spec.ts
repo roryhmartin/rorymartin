@@ -33,6 +33,20 @@ describe('Boss', () => {
     expect(dieLabel()).toBe('Die showing 1');
   });
 
+  it('tumbles the die until its animation ends', async () => {
+    const { fixture, rollButton } = renderWithRolls(3);
+    await fixture.whenStable();
+    const die = (fixture.nativeElement as HTMLElement).querySelector('app-die')!;
+
+    rollButton.click();
+    await fixture.whenStable();
+    expect(die.classList).toContain('tumbling');
+
+    die.dispatchEvent(new Event('animationend'));
+    await fixture.whenStable();
+    expect(die.classList).not.toContain('tumbling');
+  });
+
   it('never rolls the same face twice in a row', async () => {
     // The die starts on 6, so a 6 is rejected and the next roll is used.
     const { fixture, rollButton, dieLabel } = renderWithRolls(6, 2);

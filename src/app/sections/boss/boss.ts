@@ -1,10 +1,8 @@
-import { Component, DestroyRef, inject, signal } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { FACTS } from '../../data/facts';
 import { DieFace } from '../../data/models/die-face';
 import { DiceService } from '../../services/dice-service';
 import { Die } from '../../shared/die/die';
-
-const TUMBLE_MS = 500;
 
 @Component({
   selector: 'app-boss',
@@ -18,26 +16,20 @@ export class Boss {
 
   protected readonly face = signal<DieFace>(6);
   protected readonly fact = signal('');
+
+  // True while the die's tumble animation plays. The template sets it back to
+  // false when the browser reports the animation has ended.
   protected readonly rolling = signal(false);
-
-  private tumbleTimer?: ReturnType<typeof setTimeout>;
-
-  constructor() {
-    inject(DestroyRef).onDestroy(() => clearTimeout(this.tumbleTimer));
-  }
 
   protected roll(): void {
     // Never repeat the last face, so every click changes something.
-    let next: DieFace;
-    do {
+    let next = this.dice.roll();
+    while (next === this.face()) {
       next = this.dice.roll();
-    } while (next === this.face());
+    }
 
     this.face.set(next);
     this.fact.set(`You rolled a ${next}. ${FACTS[next]}`);
-
     this.rolling.set(true);
-    clearTimeout(this.tumbleTimer);
-    this.tumbleTimer = setTimeout(() => this.rolling.set(false), TUMBLE_MS);
   }
 }
