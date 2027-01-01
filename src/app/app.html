@@ -1,21 +1,7 @@
 <app-site-nav />
 
-<main id="content" class="page" tabindex="-1">
-  <header id="top" class="title">
-    <span class="sc kicker">An adventure in which</span>
-    <h1 class="outline">Rory Martin</h1>
-    <span class="sc kicker">writes software, fuelled by tea</span>
-  </header>
-
-  <div class="opening">
-    <app-prologue class="card prologue" />
-    <app-character-card class="card character" role="complementary" aria-label="Character card" />
-  </div>
-
-  <app-past-deeds />
-  <app-inventory />
-  <app-side-quests />
-  <app-boss />
+<main id="content" tabindex="-1">
+  <router-outlet />
 </main>
 
 <app-site-footer />
