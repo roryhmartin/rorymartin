@@ -30,6 +30,7 @@ describe('JobCard', () => {
     expect(points.hidden).toBe(false);
     expect(button.getAttribute('aria-expanded')).toBe('true');
     expect(button.textContent).toContain('Close the card');
+    expect(fixture.nativeElement.classList).toContain('open');
   });
 
   it('hides the points again on a second click', async () => {

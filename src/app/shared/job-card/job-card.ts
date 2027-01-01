@@ -5,6 +5,8 @@ import { Job } from '../../data/models/job';
   selector: 'app-job-card',
   templateUrl: './job-card.html',
   styleUrl: './job-card.scss',
+  // Lets Past Deeds see which card is open, so its neighbour does not stretch to match.
+  host: { '[class.open]': 'open()' },
 })
 export class JobCard {
   readonly job = input.required<Job>();
