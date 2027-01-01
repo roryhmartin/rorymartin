@@ -1,0 +1,83 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  container: character / inline-size;
+}
+
+.banner {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 18px;
+  background: var(--ink);
+  color: var(--bone);
+  font-size: 15px;
+}
+
+.name {
+  font-size: 28px;
+}
+
+.portrait {
+  border-bottom: 3px solid var(--ink);
+}
+
+// When the card is stacked full width, put the portrait beside the traits instead of above.
+// A container query reacts to the card's own width, not the screen's.
+@container character (min-width: 560px) {
+  .layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+  }
+
+  .portrait {
+    align-self: stretch;
+    border-bottom: 0;
+    border-right: 3px solid var(--ink);
+  }
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px;
+}
+
+.traits {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.trait {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.trait-text {
+  display: flex;
+  flex-direction: column;
+
+  em {
+    font-size: 16px;
+  }
+}
+
+.trait-name {
+  font-size: 19px;
+}
+
+.ability {
+  margin: 0;
+  padding-top: 12px;
+  border-top: 2px solid var(--ink);
+  font-size: 17px;
+  line-height: 1.5;
+}
