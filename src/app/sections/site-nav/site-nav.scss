@@ -46,6 +46,20 @@ a {
   color: var(--dim);
 }
 
+// Phones: links in a tidy 2 by 2 grid, and drop the decorative page note.
+@media (max-width: 560px) {
+  .links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    gap: 0 16px;
+  }
+
+  .page-note {
+    display: none;
+  }
+}
+
 // Off screen until a keyboard user tabs to it.
 .skip-link {
   position: absolute;

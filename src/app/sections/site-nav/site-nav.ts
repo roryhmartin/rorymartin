@@ -10,5 +10,6 @@ export class SiteNav {
     { href: '#past-deeds', label: 'I · Experience' },
     { href: '#inventory', label: 'II · Items' },
     { href: '#side-quests', label: 'III · Projects' },
+    { href: '#boss', label: 'IV · Contact' },
   ];
 }
