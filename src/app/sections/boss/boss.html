@@ -1,0 +1,34 @@
+<section id="boss" class="card boss" aria-labelledby="boss-heading">
+  <div class="emblem hatch-dense" aria-hidden="true">
+    <span class="display numeral">IV</span>
+  </div>
+
+  <div class="body">
+    <span class="sc label">Boss card</span>
+    <h2 id="boss-heading" class="title">The Unfilled Vacancy</h2>
+    <p>
+      A foul beast that lurks in every backlog. To defeat it, you will need a developer skilled in C#
+      and .NET, Domain Driven Design and Clean Architecture, Entity Framework Core and relational
+      databases, Angular, Vue and TypeScript, and testing with NUnit.
+    </p>
+
+    <ul class="contact">
+      <li><a class="ink-button" href="mailto:rorymartin3d@gmail.com">Send word · email</a></li>
+      <li>
+        <a class="ink-button ink-button-light" href="https://github.com/roryhmartin" target="_blank"
+          rel="noopener">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+      </li>
+      <li>
+        <a class="ink-button ink-button-light" href="https://www.linkedin.com/in/rory-martin-26398070/"
+          target="_blank" rel="noopener">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
+      </li>
+    </ul>
+
+    <div class="roll">
+      <button type="button" class="ink-button ink-button-light" (click)="roll()">Roll for a fact</button>
+      <app-die class="die" [class.tumbling]="rolling()" [face]="face()" [label]="'Die showing ' + face()" />
+    </div>
+
+    <p class="fact" aria-live="polite">{{ fact() }}</p>
+  </div>
+</section>

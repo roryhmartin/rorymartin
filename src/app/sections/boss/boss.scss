@@ -1,0 +1,115 @@
+// The card measures its own width: emblem beside the text when wide, above it when narrow.
+:host {
+  display: block;
+  container: boss / inline-size;
+}
+
+.boss {
+  display: flex;
+  flex-direction: column;
+}
+
+.emblem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  border-bottom: 3px solid var(--ink);
+}
+
+@container boss (min-width: 640px) {
+  .boss {
+    flex-direction: row;
+  }
+
+  .emblem {
+    flex: 1 1 0;
+    min-height: 220px;
+    border-bottom: 0;
+    border-right: 3px solid var(--ink);
+  }
+
+  .body {
+    flex: 2 1 0;
+  }
+}
+
+.numeral {
+  padding: 6px 18px;
+  border: 3px solid var(--ink);
+  background: var(--bone);
+  font-size: 40px;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: clamp(20px, 3vw, 32px);
+
+  p {
+    margin: 0;
+    line-height: 1.6;
+  }
+}
+
+.label {
+  font-size: 16px;
+  letter-spacing: 2px;
+}
+
+.title {
+  font-size: clamp(34px, 5vw, 48px);
+  line-height: 1;
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.roll {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.die {
+  --die-size: 48px;
+}
+
+.tumbling {
+  animation: tumble 0.5s ease;
+}
+
+@keyframes tumble {
+  0% {
+    transform: rotate(0);
+  }
+
+  25% {
+    transform: rotate(-14deg);
+  }
+
+  50% {
+    transform: rotate(12deg);
+  }
+
+  75% {
+    transform: rotate(-6deg);
+  }
+
+  100% {
+    transform: rotate(0);
+  }
+}
+
+// Reserves a line so the card does not jump when the first fact appears.
+.fact {
+  min-height: 1.6em;
+  font-style: italic;
+}
