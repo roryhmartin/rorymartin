@@ -2,10 +2,18 @@ import { Component, afterNextRender, computed, signal } from '@angular/core';
 import { Castle } from '../../shared/castle/castle';
 
 export function lightFor(hour: number | null): string {
-  if (hour === null) return 'Pale light';
-  if (hour >= 22 || hour < 5) return 'Moonlight';
-  if (hour < 12) return 'Morning light';
-  if (hour < 18) return 'Afternoon light';
+  if (hour === null) {
+    return 'Pale light';
+  }
+  if (hour >= 22 || hour < 5) {
+    return 'Moonlight';
+  }
+  if (hour < 12) {
+    return 'Morning light';
+  }
+  if (hour < 18) {
+    return 'Afternoon light';
+  }
   return 'Evening light';
 }
 

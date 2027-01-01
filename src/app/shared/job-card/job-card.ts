@@ -13,6 +13,6 @@ export class JobCard {
   protected readonly pointsId = computed(() => `job-${this.job().id}-points`);
 
   protected toggle(): void {
-    this.open.update((isOpen) => !isOpen);
+    this.open.set(!this.open());
   }
 }
