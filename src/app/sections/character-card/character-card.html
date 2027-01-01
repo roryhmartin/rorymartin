@@ -10,7 +10,7 @@
     <ul class="traits">
       @for (trait of traits; track trait.name) {
         <li class="trait">
-          <app-die [face]="trait.score" />
+          <app-die [face]="trait.score" aria-hidden="true" />
           <span class="trait-text">
             <span class="sc trait-name">{{ trait.name }} <span class="visually-hidden">{{ trait.score }} of 6</span></span>
             <em>{{ trait.description }}</em>

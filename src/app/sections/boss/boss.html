@@ -26,7 +26,8 @@
 
     <div class="roll">
       <button type="button" class="ink-button ink-button-light" (click)="roll()">Roll for a fact</button>
-      <app-die class="die" [class.tumbling]="rolling()" [face]="face()" [label]="'Die showing ' + face()" />
+      <app-die class="die" [class.tumbling]="rolling()" [face]="face()" role="img"
+        [attr.aria-label]="'Die showing ' + face()" />
     </div>
 
     <p class="fact" aria-live="polite">{{ fact() }}</p>

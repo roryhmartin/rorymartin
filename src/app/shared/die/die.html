@@ -1,3 +1,5 @@
-@for (hasPip of spots(); track $index) {
-  <span class="spot" [class.pip]="hasPip"></span>
+@for (row of grid(); track $index) {
+  @for (cell of row; track $index) {
+    <span class="spot" [class.pip]="cell === 1"></span>
+  }
 }
