@@ -1,0 +1,9 @@
+<section id="past-deeds" aria-labelledby="past-deeds-heading">
+  <app-chapter-heading headingId="past-deeds-heading">I · Past Deeds</app-chapter-heading>
+
+  <div class="jobs">
+    @for (job of jobs; track job.id) {
+      <app-job-card class="card" [job]="job" />
+    }
+  </div>
+</section>

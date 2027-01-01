@@ -1,0 +1,13 @@
+section {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+// As many 420px-wide columns as fit; one column on phones.
+.jobs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
+  align-items: start;
+  gap: 32px;
+}
