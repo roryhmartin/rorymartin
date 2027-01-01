@@ -5,11 +5,11 @@
     @for (quest of quests; track quest.name) {
       <li>
         @if (quest.href) {
-          <a class="card quest quest-link" [href]="quest.href" target="_blank" rel="noopener">
+          <a class="card lift quest quest-link" [href]="quest.href" target="_blank" rel="noopener">
             <app-quest-card [quest]="quest" />
           </a>
         } @else {
-          <article class="card quest">
+          <article class="card lift quest">
             <app-quest-card [quest]="quest" />
           </article>
         }

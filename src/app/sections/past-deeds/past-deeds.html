@@ -3,7 +3,7 @@
 
   <div class="jobs">
     @for (job of jobs; track job.id) {
-      <app-job-card class="card" [job]="job" />
+      <app-job-card class="card lift" [job]="job" />
     }
   </div>
 
@@ -14,7 +14,7 @@
 
   <ul class="tomes">
     @for (tome of tomes; track tome.name) {
-      <li class="card tome">
+      <li class="card lift tome">
         <div class="plate {{ tome.texture }}">
           <span class="sc grade">{{ tome.grade }}</span>
         </div>
