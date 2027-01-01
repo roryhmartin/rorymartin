@@ -32,7 +32,7 @@
   0%,
   100% {
     opacity: 1;
-    filter: drop-shadow(0 0 10px color-mix(in srgb, var(--bone) 12%, transparent));
+    filter: drop-shadow(0 0 10px color-mix(in srgb, var(--accent) 12%, transparent));
   }
 
   18% {
@@ -41,7 +41,7 @@
 
   21% {
     opacity: 1;
-    filter: drop-shadow(0 0 14px color-mix(in srgb, var(--bone) 18%, transparent));
+    filter: drop-shadow(0 0 14px color-mix(in srgb, var(--accent) 18%, transparent));
   }
 
   47% {
@@ -50,7 +50,7 @@
 
   49% {
     opacity: 0.9;
-    filter: drop-shadow(0 0 6px color-mix(in srgb, var(--bone) 8%, transparent));
+    filter: drop-shadow(0 0 6px color-mix(in srgb, var(--accent) 8%, transparent));
   }
 
   52% {
@@ -59,7 +59,7 @@
 
   78% {
     opacity: 0.96;
-    filter: drop-shadow(0 0 12px color-mix(in srgb, var(--bone) 15%, transparent));
+    filter: drop-shadow(0 0 12px color-mix(in srgb, var(--accent) 15%, transparent));
   }
 }
 
