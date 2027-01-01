@@ -1,0 +1,23 @@
+<section class="card glance" aria-labelledby="glance-heading">
+  <div class="about">
+    <h2 id="glance-heading" class="label">At a glance</h2>
+    <p>{{ summary }}</p>
+    <ul class="tag-list" aria-label="Main skills">
+      @for (skill of skills; track skill) {
+        <li class="tag">{{ skill }}</li>
+      }
+    </ul>
+  </div>
+
+  <ul class="contact">
+    <li><a class="ink-button" href="mailto:rorymartin3d@gmail.com">Email</a></li>
+    <li>
+      <a class="ink-button ink-button-light" href="https://github.com/roryhmartin" target="_blank"
+        rel="noopener">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </li>
+    <li>
+      <a class="ink-button ink-button-light" href="https://www.linkedin.com/in/rory-martin-26398070/"
+        target="_blank" rel="noopener">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </li>
+  </ul>
+</section>
