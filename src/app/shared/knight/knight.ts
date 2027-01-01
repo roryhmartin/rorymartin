@@ -4,15 +4,6 @@ import { Component } from '@angular/core';
 @Component({
   selector: 'app-knight',
   templateUrl: './knight.svg',
-  styles: `
-    :host {
-      display: block;
-    }
-
-    svg {
-      width: 100%;
-      height: auto;
-    }
-  `,
+  styleUrl: './knight.scss',
 })
 export class Knight {}
