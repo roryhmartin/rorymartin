@@ -1,4 +1,4 @@
-import { DieFace } from '../shared/die/die';
+import { DieFace } from './models/die-face';
 
 // One fact per die face, shown by the Roll for a fact button.
 export const FACTS: Record<DieFace, string> = {

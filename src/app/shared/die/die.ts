@@ -1,7 +1,5 @@
 import { Component, computed, input } from '@angular/core';
-
-// Only these six numbers are allowed as a face.
-export type DieFace = 1 | 2 | 3 | 4 | 5 | 6;
+import { DieFace } from '../../data/models/die-face';
 
 // Each face drawn as a 3 by 3 grid: 1 is a pip, 0 is empty.
 const FACES: Record<DieFace, number[][]> = {
