@@ -1,0 +1,22 @@
+:host {
+  display: block;
+}
+
+h2 {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.title {
+  flex: 0 1 auto;
+  font-size: clamp(36px, 6vw, 60px);
+  line-height: 1;
+  text-align: center;
+}
+
+.rule {
+  flex: 1;
+  min-width: 16px;
+  border-top: 3px double var(--bone);
+}
