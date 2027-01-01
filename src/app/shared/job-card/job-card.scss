@@ -67,6 +67,11 @@ p,
     display: none;
   }
 
+  // Unfolds from the top each time the card is opened.
+  @media (prefers-reduced-motion: no-preference) {
+    animation: unfold 0.45s ease both;
+  }
+
   li {
     display: flex;
     gap: 12px;
@@ -91,4 +96,16 @@ p,
 
 .toggle {
   align-self: flex-start;
+}
+
+@keyframes unfold {
+  from {
+    clip-path: inset(0 0 100% 0);
+    opacity: 0;
+  }
+
+  to {
+    clip-path: inset(0);
+    opacity: 1;
+  }
 }
