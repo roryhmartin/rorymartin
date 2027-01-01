@@ -1,0 +1,27 @@
+button {
+  display: flex;
+  min-height: 44px;
+  padding: 0;
+  border: 2px solid var(--bone);
+  background: var(--ink);
+  color: var(--bone);
+  font-family: var(--font-sc);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+}
+
+// The palette in use is filled in.
+.current {
+  background: var(--bone);
+  color: var(--ink);
+}
+
+button:hover .option:not(.current) {
+  text-decoration: underline;
+}

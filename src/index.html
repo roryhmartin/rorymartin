@@ -9,6 +9,8 @@
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <!-- Apply a saved colour theme before the page paints, so there is no flash of the other palette. -->
+  <script>try { if (localStorage.getItem('theme') === 'neon') document.documentElement.dataset.theme = 'neon'; } catch (e) {}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@500;900&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap">

@@ -1,7 +1,9 @@
 import { Component } from '@angular/core';
+import { ThemeToggle } from '../../shared/theme-toggle/theme-toggle';
 
 @Component({
   selector: 'app-site-nav',
+  imports: [ThemeToggle],
   templateUrl: './site-nav.html',
   styleUrl: './site-nav.scss',
 })
