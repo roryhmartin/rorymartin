@@ -1,0 +1,13 @@
+<a class="skip-link sc" href="#content">Skip to content</a>
+
+<nav aria-label="Main">
+  <div class="bar">
+    <a class="mark display" href="#top" aria-label="Rory Martin, back to top">RM</a>
+    <ul class="links sc">
+      @for (link of links; track link.href) {
+        <li><a [href]="link.href">{{ link.label }}</a></li>
+      }
+    </ul>
+    <span class="page-note sc" aria-hidden="true">Turn to page 1</span>
+  </div>
+</nav>

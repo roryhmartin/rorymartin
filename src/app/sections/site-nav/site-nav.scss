@@ -1,0 +1,67 @@
+nav {
+  border-bottom: 3px double var(--bone);
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 24px;
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: 10px var(--gutter);
+}
+
+a {
+  text-decoration: none;
+}
+
+.mark {
+  font-size: 32px;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 26px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 18px;
+
+  a {
+    display: inline-block;
+    padding: 10px 0;
+    border-bottom: 2px solid transparent;
+
+    &:hover {
+      border-bottom-color: currentColor;
+    }
+  }
+}
+
+.page-note {
+  font-size: 15px;
+  color: var(--dim);
+}
+
+// Off screen until a keyboard user tabs to it.
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 10;
+  padding: 8px 16px;
+  background: var(--bone);
+  color: var(--ink);
+  transform: translateY(-200%);
+
+  &:focus {
+    transform: none;
+  }
+
+  &:focus-visible {
+    outline-color: var(--ink);
+  }
+}

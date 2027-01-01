@@ -1,51 +1,9 @@
-<!-- Temporary design system specimen. Replaced by the real sections in Phase 4. -->
-<main class="page">
-  <p class="sc label">Design system specimen</p>
-  <h1 class="outline hero">Rory Martin</h1>
-  <p class="display-light subtitle">writes software, fuelled by tea</p>
+<app-site-nav />
 
-  <section aria-labelledby="type-heading">
-    <h2 id="type-heading" class="outline">Type</h2>
-    <p>
-      IM Fell English for body text. Before you lie three passages, and there is no turning back.
-      <em>Italic for asides and flavour text.</em>
-    </p>
-    <p class="sc">IM Fell English SC for labels and small caps</p>
-    <p class="display">Grenze Gotisch 900 for headings</p>
-    <p class="display-light">Grenze Gotisch 500 for lighter display text</p>
-  </section>
-
-  <section aria-labelledby="colour-heading">
-    <h2 id="colour-heading" class="outline">Colour</h2>
-    <ul class="swatches">
-      <li><span class="swatch" style="background: var(--ink)"></span><span class="sc">Ink</span> #0c0b0a</li>
-      <li><span class="swatch" style="background: var(--bone)"></span><span class="sc">Bone</span> #ece6d6</li>
-      <li><span class="swatch" style="background: var(--dim)"></span><span class="sc">Dim</span> #b9b2a0</li>
-    </ul>
-  </section>
-
-  <section aria-labelledby="texture-heading">
-    <h2 id="texture-heading" class="outline">Texture</h2>
-    <p class="sc dim">On bone</p>
-    <ul class="tiles">
-      @for (texture of textures; track texture) {
-        <li class="tile on-bone {{ texture }}"><span class="tile-name sc">{{ texture }}</span></li>
-      }
-    </ul>
-    <p class="sc dim">On ink, with .texture-bone</p>
-    <ul class="tiles">
-      @for (texture of textures; track texture) {
-        <li class="tile on-ink texture-bone {{ texture }}"><span class="tile-name sc">{{ texture }}</span></li>
-      }
-    </ul>
-  </section>
-
-  <section aria-labelledby="card-heading">
-    <h2 id="card-heading" class="outline">Card</h2>
-    <article class="card demo-card">
-      <p class="sc">Item</p>
-      <h3>Potion of Refactoring</h3>
-      <p><em>Drink to untangle one knot of legacy code. Side effects may include tests.</em></p>
-    </article>
-  </section>
+<main id="content" class="page" tabindex="-1">
+  <header id="top" class="title">
+    <span class="sc kicker">An adventure in which</span>
+    <h1 class="outline">Rory Martin</h1>
+    <span class="sc kicker">writes software, fuelled by tea</span>
+  </header>
 </main>
