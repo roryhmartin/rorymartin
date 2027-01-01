@@ -1,0 +1,34 @@
+<section id="side-quests" aria-labelledby="side-quests-heading">
+  <app-chapter-heading headingId="side-quests-heading">III · Side Quests</app-chapter-heading>
+
+  <ul class="quests">
+    @for (quest of quests; track quest.name) {
+      <li>
+        <!-- Same card contents either way; only the wrapper changes. -->
+        @if (quest.href) {
+          <a class="card quest quest-link" [href]="quest.href" target="_blank" rel="noopener">
+            <ng-container *ngTemplateOutlet="contents; context: { $implicit: quest, link: true }" />
+          </a>
+        } @else {
+          <article class="card quest">
+            <ng-container *ngTemplateOutlet="contents; context: { $implicit: quest, link: false }" />
+          </article>
+        }
+      </li>
+    }
+  </ul>
+</section>
+
+<ng-template #contents let-quest let-link="link">
+  <div class="plate {{ quest.texture }}" aria-hidden="true"></div>
+  <div class="body">
+    <h3 class="display name">
+      {{ quest.name }}
+      @if (link) {
+        <span class="visually-hidden">(opens in a new tab)</span>
+      }
+    </h3>
+    <p>{{ quest.description }}</p>
+    <span class="sc stack">{{ quest.stack }}</span>
+  </div>
+</ng-template>

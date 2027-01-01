@@ -1,0 +1,68 @@
+section {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+// 220px columns: four across on desktop, two on tablets, one on phones.
+// The 5px padding leaves room for each card's outer rule.
+.quests {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  gap: 32px;
+  margin: 0;
+  padding: 5px;
+  list-style: none;
+
+  li {
+    display: flex;
+  }
+}
+
+.quest {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  text-decoration: none;
+}
+
+// Linked cards: underline the name on hover, and a bone ring outside the card's ink rule on focus.
+.quest-link {
+  &:hover .name {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+  }
+
+  &:focus-visible {
+    outline: 3px solid var(--bone);
+    outline-offset: 8px;
+  }
+}
+
+.plate {
+  height: 80px;
+  border-bottom: 3px solid var(--ink);
+}
+
+.body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px;
+
+  p {
+    margin: 0;
+    line-height: 1.55;
+  }
+}
+
+.name {
+  font-size: 28px;
+  line-height: 1;
+}
+
+.stack {
+  margin-top: auto;
+  font-size: 15px;
+}

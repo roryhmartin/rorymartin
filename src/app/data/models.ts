@@ -20,6 +20,15 @@ export interface Item {
   texture: Texture;
 }
 
+export interface Quest {
+  name: string;
+  description: string;
+  stack: string;
+  texture: Texture;
+  // Optional: quests without a public link render as plain cards.
+  href?: string;
+}
+
 export interface Tome {
   name: string;
   where: string;
