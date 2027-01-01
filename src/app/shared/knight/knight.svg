@@ -75,7 +75,6 @@
 <rect x="246" y="0" width="100" height="400" fill="url(#kx)" clip-path="url(#cclup)"/>
 <path d="M144 134 L200 128 L256 134" fill="none" stroke="#0c0b0a" stroke-width="1.6"/>
 <path d="M126 152 L136 150 L136 158 L126 160 Z" fill="#0c0b0a"/>
-<g fill="#ece6d6" stroke="#0c0b0a" stroke-width="3"><circle cx="134" cy="168" r="6"/><circle cx="266" cy="168" r="6"/></g>
 </g></g><clipPath id="halfHeart"><rect x="0" y="0" width="8" height="16"/></clipPath>
 <g transform="translate(34 462)"><path d="M0 4 Q0 0 4 0 Q7 0 8 3 Q9 0 12 0 Q16 0 16 4 Q16 9 8 15 Q0 9 0 4 Z" fill="#ece6d6"/></g>
 <g transform="translate(54 462)"><path d="M0 4 Q0 0 4 0 Q7 0 8 3 Q9 0 12 0 Q16 0 16 4 Q16 9 8 15 Q0 9 0 4 Z" fill="#ece6d6"/></g>
