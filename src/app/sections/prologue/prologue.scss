@@ -3,48 +3,9 @@
   flex-direction: column;
 }
 
+// The castle brings its own sky and shape; the prologue only adds the rule beneath it.
 .scene {
-  position: relative;
-  // Same shape as the drawing, so wide cards show the whole castle. The minimum keeps it legible on phones.
-  aspect-ratio: 600 / 280;
-  min-height: 200px;
-  overflow: hidden;
   border-bottom: 3px solid var(--ink);
-
-  svg {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-  }
-}
-
-.ink {
-  fill: var(--ink);
-}
-
-.bone {
-  fill: var(--bone);
-}
-
-.ink-stroke {
-  stroke: var(--ink);
-  stroke-width: 3;
-}
-
-.windows {
-  animation: flicker 4s ease-in-out infinite;
-}
-
-@keyframes flicker {
-  0%,
-  100% {
-    opacity: 1;
-  }
-
-  50% {
-    opacity: 0.6;
-  }
 }
 
 .body {

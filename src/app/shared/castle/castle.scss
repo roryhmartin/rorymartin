@@ -1,0 +1,45 @@
+// Same shape as the drawing, so wide spaces show the whole castle.
+// The minimum keeps it legible on phones (the sides are cropped instead).
+:host {
+  position: relative;
+  display: block;
+  aspect-ratio: 600 / 280;
+  min-height: 200px;
+  overflow: hidden;
+  background-color: var(--bone);
+}
+
+svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.ink {
+  fill: var(--ink);
+}
+
+.bone {
+  fill: var(--bone);
+}
+
+.ink-stroke {
+  stroke: var(--ink);
+  stroke-width: 3;
+}
+
+.windows {
+  animation: flicker 4s ease-in-out infinite;
+}
+
+@keyframes flicker {
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.6;
+  }
+}

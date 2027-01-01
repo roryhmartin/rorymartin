@@ -1,4 +1,5 @@
 import { Component, afterNextRender, computed, signal } from '@angular/core';
+import { Castle } from '../../shared/castle/castle';
 
 // The light through the cell window for a given hour, or null before the browser reports one.
 export function lightFor(hour: number | null): string {
@@ -11,6 +12,7 @@ export function lightFor(hour: number | null): string {
 
 @Component({
   selector: 'app-prologue',
+  imports: [Castle],
   templateUrl: './prologue.html',
   styleUrl: './prologue.scss',
 })
