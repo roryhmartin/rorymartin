@@ -1,6 +1,6 @@
 import { Quest } from './models/quest';
 
-// Side projects. Add an href to make a card link somewhere.
+// Side projects.
 export const QUESTS: Quest[] = [
   {
     name: 'PHP School',
