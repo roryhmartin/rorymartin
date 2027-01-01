@@ -1,34 +1,46 @@
 import { TestBed } from '@angular/core/testing';
 import { FACTS } from '../../data/facts';
+import { DieFace } from '../../data/models/die-face';
+import { DiceService } from '../../services/dice';
 import { Boss } from './boss';
 
 describe('Boss', () => {
-  afterEach(() => vi.restoreAllMocks());
+  // A fake dice service that rolls the given faces in order.
+  function renderWithRolls(...rolls: DieFace[]) {
+    const fakeDice = { roll: () => rolls.shift()! };
+    TestBed.configureTestingModule({
+      providers: [{ provide: DiceService, useValue: fakeDice }],
+    });
+
+    const fixture = TestBed.createComponent(Boss);
+    const element = fixture.nativeElement as HTMLElement;
+    return {
+      fixture,
+      rollButton: element.querySelector<HTMLButtonElement>('.roll button')!,
+      fact: () => element.querySelector('.fact')!.textContent,
+      dieLabel: () => element.querySelector('app-die')!.getAttribute('aria-label'),
+    };
+  }
 
   it('shows the fact for the rolled face and updates the die', async () => {
-    // Math.random() of 0 rolls a 1.
-    vi.spyOn(Math, 'random').mockReturnValue(0);
-    const fixture = TestBed.createComponent(Boss);
-    await fixture.whenStable();
-    const element = fixture.nativeElement as HTMLElement;
-
-    element.querySelector<HTMLButtonElement>('.roll button')!.click();
+    const { fixture, rollButton, fact, dieLabel } = renderWithRolls(1);
     await fixture.whenStable();
 
-    expect(element.querySelector('.fact')!.textContent).toContain(`You rolled a 1. ${FACTS[1]}`);
-    expect(element.querySelector('app-die')!.getAttribute('aria-label')).toBe('Die showing 1');
+    rollButton.click();
+    await fixture.whenStable();
+
+    expect(fact()).toContain(`You rolled a 1. ${FACTS[1]}`);
+    expect(dieLabel()).toBe('Die showing 1');
   });
 
   it('never rolls the same face twice in a row', async () => {
-    // The die starts on 6. The first random value would roll 6 again, so it must reroll.
-    vi.spyOn(Math, 'random').mockReturnValueOnce(0.99).mockReturnValueOnce(0.2);
-    const fixture = TestBed.createComponent(Boss);
-    await fixture.whenStable();
-    const element = fixture.nativeElement as HTMLElement;
-
-    element.querySelector<HTMLButtonElement>('.roll button')!.click();
+    // The die starts on 6, so a 6 is rejected and the next roll is used.
+    const { fixture, rollButton, dieLabel } = renderWithRolls(6, 2);
     await fixture.whenStable();
 
-    expect(element.querySelector('app-die')!.getAttribute('aria-label')).toBe('Die showing 2');
+    rollButton.click();
+    await fixture.whenStable();
+
+    expect(dieLabel()).toBe('Die showing 2');
   });
 });
