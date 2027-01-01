@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { QUESTS } from '../../data/quests';
 import { ChapterHeading } from '../../shared/chapter-heading/chapter-heading';
-import { QuestCard } from './quest-card';
+import { QuestCard } from '../../shared/quest-card/quest-card';
 
 @Component({
   selector: 'app-side-quests',
