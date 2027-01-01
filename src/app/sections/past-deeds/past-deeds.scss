@@ -4,17 +4,11 @@ section {
   gap: 28px;
 }
 
+// One card per line, read top to bottom like a timeline.
 .jobs {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
+  display: flex;
+  flex-direction: column;
   gap: 32px;
-}
-
-// Cards in a row share a height, but when one opens its row partner keeps its own height.
-// The grid is at most two columns, so cards pair up 1 and 2, 3 and 4.
-.jobs > .open:nth-child(odd) + app-job-card,
-.jobs > app-job-card:nth-child(odd):has(+ .open) {
-  align-self: start;
 }
 
 .tomes-heading {

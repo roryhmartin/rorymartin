@@ -38,7 +38,6 @@
 
 .body {
   display: flex;
-  flex: 1;
   flex-direction: column;
   gap: 14px;
   padding: 20px;
@@ -47,6 +46,12 @@
     margin: 0;
     line-height: 1.6;
   }
+}
+
+// Cards are full width, so keep text to a comfortable reading length.
+p,
+.points {
+  max-width: 75ch;
 }
 
 .points {
@@ -84,8 +89,6 @@
   }
 }
 
-// Sits at the bottom so buttons line up across cards of different lengths.
 .toggle {
   align-self: flex-start;
-  margin-top: auto;
 }
