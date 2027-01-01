@@ -5,7 +5,9 @@
 
 .scene {
   position: relative;
-  height: clamp(200px, 26vw, 280px);
+  // Same shape as the drawing, so wide cards show the whole castle. The minimum keeps it legible on phones.
+  aspect-ratio: 600 / 280;
+  min-height: 200px;
   overflow: hidden;
   border-bottom: 3px solid var(--ink);
 
