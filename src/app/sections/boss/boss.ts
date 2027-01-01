@@ -1,7 +1,7 @@
 import { Component, DestroyRef, inject, signal } from '@angular/core';
 import { FACTS } from '../../data/facts';
 import { DieFace } from '../../data/models/die-face';
-import { DiceService } from '../../services/dice';
+import { DiceService } from '../../services/dice-service';
 import { Die } from '../../shared/die/die';
 
 const TUMBLE_MS = 500;

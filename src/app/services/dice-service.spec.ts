@@ -1,5 +1,5 @@
 import { TestBed } from '@angular/core/testing';
-import { DiceService } from './dice';
+import { DiceService } from './dice-service';
 
 describe('DiceService', () => {
   let dice: DiceService;

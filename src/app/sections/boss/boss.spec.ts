@@ -1,7 +1,7 @@
 import { TestBed } from '@angular/core/testing';
 import { FACTS } from '../../data/facts';
 import { DieFace } from '../../data/models/die-face';
-import { DiceService } from '../../services/dice';
+import { DiceService } from '../../services/dice-service';
 import { Boss } from './boss';
 
 describe('Boss', () => {
