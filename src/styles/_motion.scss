@@ -14,4 +14,18 @@
         9px 9px 0 5px var(--dim);
     }
   }
+
+  // Set by the appReveal directive: hidden slightly lower, then risen into place.
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition:
+      opacity 0.7s ease,
+      transform 0.7s ease;
+  }
+
+  .reveal.revealed {
+    opacity: 1;
+    transform: none;
+  }
 }
