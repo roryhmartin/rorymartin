@@ -1,45 +1,41 @@
-import { TestBed } from '@angular/core/testing';
+import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { FACTS } from '../../data/facts';
-import { DieFace } from '../../data/models/die-face';
 import { DiceService } from '../../services/dice-service';
 import { Boss } from './boss';
 
 describe('Boss', () => {
-  // A fake dice service that rolls the given faces in order.
-  function renderWithRolls(...rolls: DieFace[]) {
-    const fakeDice = { roll: () => rolls.shift()! };
+  let fixture: ComponentFixture<Boss>;
+  let element: HTMLElement;
+
+  // Creates the boss card with a fake dice service, so each test decides what gets rolled.
+  async function createBoss(fakeDice: Partial<DiceService>) {
     TestBed.configureTestingModule({
       providers: [{ provide: DiceService, useValue: fakeDice }],
     });
+    fixture = TestBed.createComponent(Boss);
+    element = fixture.nativeElement;
+    await fixture.whenStable();
+  }
 
-    const fixture = TestBed.createComponent(Boss);
-    const element = fixture.nativeElement as HTMLElement;
-    return {
-      fixture,
-      rollButton: element.querySelector<HTMLButtonElement>('.roll button')!,
-      fact: () => element.querySelector('.fact')!.textContent,
-      dieLabel: () => element.querySelector('app-die')!.getAttribute('aria-label'),
-    };
+  async function clickRoll() {
+    element.querySelector<HTMLButtonElement>('.roll button')!.click();
+    await fixture.whenStable();
   }
 
   it('shows the fact for the rolled face and updates the die', async () => {
-    const { fixture, rollButton, fact, dieLabel } = renderWithRolls(1);
-    await fixture.whenStable();
+    await createBoss({ roll: vi.fn().mockReturnValue(1) });
 
-    rollButton.click();
-    await fixture.whenStable();
+    await clickRoll();
 
-    expect(fact()).toContain(`You rolled a 1. ${FACTS[1]}`);
-    expect(dieLabel()).toBe('Die showing 1');
+    expect(element.querySelector('.fact')!.textContent).toContain(`You rolled a 1. ${FACTS[1]}`);
+    expect(element.querySelector('app-die')!.getAttribute('aria-label')).toBe('Die showing 1');
   });
 
   it('tumbles the die until its animation ends', async () => {
-    const { fixture, rollButton } = renderWithRolls(3);
-    await fixture.whenStable();
-    const die = (fixture.nativeElement as HTMLElement).querySelector('app-die')!;
+    await createBoss({ roll: vi.fn().mockReturnValue(3) });
+    const die = element.querySelector('app-die')!;
 
-    rollButton.click();
-    await fixture.whenStable();
+    await clickRoll();
     expect(die.classList).toContain('tumbling');
 
     die.dispatchEvent(new Event('animationend'));
@@ -48,13 +44,11 @@ describe('Boss', () => {
   });
 
   it('never rolls the same face twice in a row', async () => {
-    // The die starts on 6, so a 6 is rejected and the next roll is used.
-    const { fixture, rollButton, dieLabel } = renderWithRolls(6, 2);
-    await fixture.whenStable();
+    // The die starts on 6, so the first roll of 6 is thrown away and the 2 is used.
+    await createBoss({ roll: vi.fn().mockReturnValueOnce(6).mockReturnValueOnce(2) });
 
-    rollButton.click();
-    await fixture.whenStable();
+    await clickRoll();
 
-    expect(dieLabel()).toBe('Die showing 2');
+    expect(element.querySelector('app-die')!.getAttribute('aria-label')).toBe('Die showing 2');
   });
 });
