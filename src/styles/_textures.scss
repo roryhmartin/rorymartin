@@ -1,11 +1,13 @@
 // Ink textures drawn in CSS. Lines are ink by default;
 // set --texture: var(--bone) (or add .texture-bone) to use them on ink.
 
+// --line-colour is the colour each texture draws with: --texture if it has been
+// set, otherwise ink. (The second value in var() is the fallback.)
 .hatch,
 .hatch-dense,
 .crosshatch,
 .stipple {
-  --_line: var(--texture, var(--ink));
+  --line-colour: var(--texture, var(--ink));
 }
 
 .texture-bone {
@@ -13,21 +15,21 @@
 }
 
 .hatch {
-  background-image: repeating-linear-gradient(135deg, var(--_line) 0 1px, transparent 1px 5px);
+  background-image: repeating-linear-gradient(135deg, var(--line-colour) 0 1px, transparent 1px 5px);
 }
 
 .hatch-dense {
-  background-image: repeating-linear-gradient(135deg, var(--_line) 0 1.5px, transparent 1.5px 3.5px);
+  background-image: repeating-linear-gradient(135deg, var(--line-colour) 0 1.5px, transparent 1.5px 3.5px);
 }
 
 .crosshatch {
   background-image:
-    repeating-linear-gradient(45deg, var(--_line) 0 1px, transparent 1px 5px),
-    repeating-linear-gradient(135deg, var(--_line) 0 1px, transparent 1px 5px);
+    repeating-linear-gradient(45deg, var(--line-colour) 0 1px, transparent 1px 5px),
+    repeating-linear-gradient(135deg, var(--line-colour) 0 1px, transparent 1px 5px);
 }
 
 .stipple {
-  background-image: radial-gradient(var(--_line) 0.8px, transparent 1.1px);
+  background-image: radial-gradient(var(--line-colour) 0.8px, transparent 1.1px);
   background-size: 5px 5px;
 }
 
