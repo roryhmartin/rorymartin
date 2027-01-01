@@ -22,6 +22,7 @@ export const QUESTS: Quest[] = [
     description: 'A small tool for tracking office days against a hybrid working target.',
     stack: 'Blazor WebAssembly',
     texture: 'hatch-dense',
+    href: 'https://roryhmartin.github.io/OfficeTimeTracker/',
   },
   {
     name: '3D Art',
