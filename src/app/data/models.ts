@@ -12,3 +12,11 @@ export interface Job {
   points: string[];
   skills: string[];
 }
+
+export interface Tome {
+  name: string;
+  where: string;
+  grade: string;
+  note: string;
+  texture: Texture;
+}

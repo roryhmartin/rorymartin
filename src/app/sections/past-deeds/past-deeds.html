@@ -6,4 +6,24 @@
       <app-job-card class="card" [job]="job" />
     }
   </div>
+
+  <h3 class="tomes-heading">
+    <span class="display">Tomes of Learning</span>
+    <span class="rule" aria-hidden="true"></span>
+  </h3>
+
+  <ul class="tomes">
+    @for (tome of tomes; track tome.name) {
+      <li class="card tome">
+        <div class="plate {{ tome.texture }}">
+          <span class="sc grade">{{ tome.grade }}</span>
+        </div>
+        <div class="tome-body">
+          <span class="sc">{{ tome.where }}</span>
+          <h4 class="display tome-name">{{ tome.name }}</h4>
+          <p>{{ tome.note }}</p>
+        </div>
+      </li>
+    }
+  </ul>
 </section>
