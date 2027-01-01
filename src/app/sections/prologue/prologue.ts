@@ -20,10 +20,11 @@ export class Prologue {
   // Null until the browser reports the visitor's local hour.
   private readonly hour = signal<number | null>(null);
 
-  protected readonly greeting = computed(
-    () =>
-      `${lightFor(this.hour())} falls through the bars of your cell. You are a visitor to the website of Rory Martin, and there is no turning back.`,
-  );
+  // Recalculates when hour changes.
+  protected readonly greeting = computed(() => {
+    const light = lightFor(this.hour());
+    return `${light} falls through the bars of your cell. You are a visitor to the website of Rory Martin, and there is no turning back.`;
+  });
 
   protected readonly choices = [
     { href: '#past-deeds', turn: 'Turn to I', text: 'If you would know of past deeds' },
