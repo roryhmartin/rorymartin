@@ -1,4 +1,5 @@
 import { Component, inject, signal } from '@angular/core';
+import { EMAIL, SOCIAL_LINKS } from '../../data/contact';
 import { FACTS } from '../../data/facts';
 import { DieFace } from '../../data/models/die-face';
 import { DiceService } from '../../services/dice-service';
@@ -12,6 +13,9 @@ import { Die } from '../../shared/die/die';
 })
 export class Boss {
   private readonly dice = inject(DiceService);
+
+  protected readonly email = EMAIL;
+  protected readonly socialLinks = SOCIAL_LINKS;
 
   protected readonly face = signal<DieFace>(6);
   protected readonly fact = signal('');

@@ -13,15 +13,12 @@
     </p>
 
     <ul class="contact">
-      <li><a class="ink-button" href="mailto:rorymartin3d@gmail.com">Send word · email</a></li>
-      <li>
-        <a class="ink-button ink-button-light" href="https://github.com/roryhmartin" target="_blank"
-          rel="noopener">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
-      </li>
-      <li>
-        <a class="ink-button ink-button-light" href="https://www.linkedin.com/in/rory-martin-26398070/"
-          target="_blank" rel="noopener">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
-      </li>
+      <li><a class="ink-button" [href]="'mailto:' + email">Send word · email</a></li>
+      @for (link of socialLinks; track link.name) {
+        <li>
+          <a class="ink-button ink-button-light" [href]="link.href" target="_blank" rel="noopener">{{ link.name }}<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </li>
+      }
     </ul>
 
     <div class="roll">
