@@ -2,3 +2,10 @@
 [build]
   command = "npm run build"
   publish = "dist/rorymartin/browser"
+
+# Any URL with no matching file gets the not-found page, with a real 404 status.
+# Netlify only applies this when no file exists, so real pages are never affected.
+[[redirects]]
+  from = "/*"
+  to = "/404/index.html"
+  status = 404
