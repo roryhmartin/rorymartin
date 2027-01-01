@@ -25,6 +25,19 @@
   }
 }
 
+// Prologue and character card side by side, stacking on narrow screens.
+.opening {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 32px;
+}
+
+.prologue {
+  flex: 1.6 1 520px;
+  min-width: 0;
+}
+
 .kicker {
   font-size: 18px;
   letter-spacing: 3px;
