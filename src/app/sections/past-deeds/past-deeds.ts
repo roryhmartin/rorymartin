@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 import { JOBS } from '../../data/jobs';
 import { TOMES } from '../../data/tomes';
 import { ChapterHeading } from '../../shared/chapter-heading/chapter-heading';
-import { JobCard } from './job-card';
+import { JobCard } from '../../shared/job-card/job-card';
 
 @Component({
   selector: 'app-past-deeds',
