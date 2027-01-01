@@ -8,7 +8,7 @@ body {
   margin: 0;
   background-color: var(--ink);
   // A faint, static dot matrix behind everything; it only shows between the cards.
-  background-image: radial-gradient(color-mix(in srgb, var(--accent) 9%, transparent) 1px, transparent 1.5px);
+  background-image: radial-gradient(color-mix(in srgb, var(--bone) 9%, transparent) 1px, transparent 1.5px);
   background-size: 14px 14px;
   color: var(--bone);
   font-family: var(--font-body);
@@ -51,12 +51,12 @@ h3 {
   font-family: var(--font-sc);
 }
 
-// Offset outline for headings on ink: an ink gap, then an echo in the accent colour.
+// Offset outline for headings on ink: an ink gap, then a bone echo.
 .outline {
   color: var(--bone);
   text-shadow:
     3px 3px 0 var(--ink),
-    5px 5px 0 var(--accent);
+    5px 5px 0 var(--bone);
 }
 
 // Visible ring for keyboard users only. currentColor keeps it readable on ink and bone.
