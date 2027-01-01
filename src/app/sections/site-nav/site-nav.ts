@@ -2,8 +2,8 @@ import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-site-nav',
-  styleUrl: './site-nav.scss',
   templateUrl: './site-nav.html',
+  styleUrl: './site-nav.scss',
 })
 export class SiteNav {
   protected readonly links = [

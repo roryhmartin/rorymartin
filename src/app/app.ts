@@ -11,7 +11,7 @@ import { SiteNav } from './sections/site-nav/site-nav';
 @Component({
   selector: 'app-root',
   imports: [SiteNav, Prologue, CharacterCard, PastDeeds, Inventory, SideQuests, Boss, SiteFooter],
-  styleUrl: './app.scss',
   templateUrl: './app.html',
+  styleUrl: './app.scss',
 })
 export class App {}
