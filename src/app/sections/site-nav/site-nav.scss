@@ -17,8 +17,11 @@ a {
   text-decoration: none;
 }
 
+// Logo home link: 40px logo inside a 44px touch target.
 .mark {
-  font-size: 32px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
 }
 
 .links {
