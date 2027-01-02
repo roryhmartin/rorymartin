@@ -43,21 +43,53 @@ a {
   }
 }
 
-.page-note {
+// Tells employers he is looking for work, with a lamp that flickers like a candle in a window.
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   font-size: 15px;
-  color: var(--dim);
+  letter-spacing: 2px;
 }
 
+.lamp {
+  width: 8px;
+  height: 8px;
+  background: var(--bone);
+  box-shadow: 0 0 8px color-mix(in srgb, var(--bone) 70%, transparent);
+
+  @media (prefers-reduced-motion: no-preference) {
+    animation: lamp 2.4s ease-in-out infinite;
+  }
+}
+
+@keyframes lamp {
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  40% {
+    opacity: 0.35;
+  }
+
+  46% {
+    opacity: 0.9;
+  }
+
+  52% {
+    opacity: 0.45;
+  }
+}
+
+// On phones the links drop below, so the status sits beside the logo.
 @media (max-width: 560px) {
   .links {
+    order: 1;
     display: grid;
     grid-template-columns: 1fr 1fr;
     width: 100%;
     gap: 0 16px;
-  }
-
-  .page-note {
-    display: none;
   }
 }
 
