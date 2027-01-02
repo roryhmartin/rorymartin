@@ -2,6 +2,7 @@ import { Component, DestroyRef, afterNextRender, inject, signal } from '@angular
 import { EMAIL, SOCIAL_LINKS } from '../../data/contact';
 import { INTRO_SKILLS, INTRO_STORY } from '../../data/intro';
 import { ContactIcon } from '../../shared/contact-icon/contact-icon';
+import { CharacterCard } from '../character-card/character-card';
 import { NoticeBoard } from '../notice-board/notice-board';
 
 const LETTER_MS = 45;
@@ -19,7 +20,7 @@ export function greetingFor(hour: number): string {
 
 @Component({
   selector: 'app-hero',
-  imports: [ContactIcon, NoticeBoard],
+  imports: [ContactIcon, NoticeBoard, CharacterCard],
   templateUrl: './hero.html',
   styleUrl: './hero.scss',
 })

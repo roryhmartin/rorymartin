@@ -1,7 +1,6 @@
 :host {
   display: flex;
   flex-direction: column;
-  container: character / inline-size;
 }
 
 .banner {
@@ -23,25 +22,32 @@
   border-bottom: 3px solid var(--ink);
 }
 
-@container character (min-width: 560px) {
-  .layout {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    align-items: center;
+.stats {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  padding: 16px 18px 6px;
+  font-size: 17px;
+
+  div {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
   }
 
-  .portrait {
-    align-self: stretch;
-    border-bottom: 0;
-    border-right: 3px solid var(--ink);
+  dd {
+    margin: 0;
+    text-align: right;
   }
 }
 
-.body {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  padding: 18px;
+// A dotted line joining each stat to its value, like a form in an old rulebook.
+.leader {
+  flex: 1;
+  min-width: 12px;
+  border-bottom: 2px dotted var(--ink);
+  transform: translateY(-4px);
 }
 
 .traits {
@@ -49,7 +55,7 @@
   flex-direction: column;
   gap: 14px;
   margin: 0;
-  padding: 0;
+  padding: 10px 18px 0;
   list-style: none;
 }
 
@@ -73,7 +79,7 @@
 }
 
 .ability {
-  margin: 0;
+  margin: 14px 18px 18px;
   padding-top: 12px;
   border-top: 2px solid var(--ink);
   font-size: 17px;

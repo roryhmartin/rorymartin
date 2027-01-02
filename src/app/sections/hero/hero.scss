@@ -100,6 +100,14 @@
   line-height: 1.55;
 }
 
+// Lines the top of the sheet up with the greeting beside it.
+.sheet {
+  justify-self: end;
+  width: 100%;
+  max-width: 390px;
+  margin: calc(clamp(0px, 4vw, 48px) + 5px) 5px 5px;
+}
+
 .skills {
   display: flex;
   flex-wrap: wrap;
@@ -150,6 +158,11 @@
 
   .tale {
     padding-top: 0;
+  }
+
+  .sheet {
+    justify-self: start;
+    margin-top: 5px;
   }
 
   .title {
