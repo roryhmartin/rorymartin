@@ -13,6 +13,34 @@
   padding-top: clamp(0px, 4vw, 48px);
 }
 
+.greeting {
+  min-height: 1.6em;
+  margin: 0;
+  color: var(--dim);
+  font-size: 21px;
+  font-style: italic;
+}
+
+// A blinking cursor, like the tip of a quill.
+.quill {
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  margin-left: 3px;
+  vertical-align: -2px;
+  background: var(--dim);
+
+  @media (prefers-reduced-motion: no-preference) {
+    animation: blink 1s steps(1) infinite;
+  }
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
 // Grenze Gotisch sits low in its line box, so the title is pulled up to sit close to the line above.
 .title {
   margin-top: -0.14em;

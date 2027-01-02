@@ -1,5 +1,7 @@
 <section class="hero" aria-label="Introduction">
   <div class="tale">
+    <!-- Decorative, so screen readers skip it rather than hear it spelled out letter by letter. -->
+    <p class="greeting" aria-hidden="true">{{ greeting() }}<span class="quill"></span></p>
     <h1 class="outline title">Rory Martin</h1>
     <p class="sc tagline">writes software, fuelled by tea</p>
     <p class="story">{{ story }}</p>
