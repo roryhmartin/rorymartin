@@ -38,6 +38,23 @@
   }
 }
 
+// On wider screens the castle stands beside the story, tall enough to show all of it.
+@media (min-width: 861px) {
+  :host {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  }
+
+  app-castle {
+    aspect-ratio: auto;
+  }
+
+  .body {
+    border-top: 0;
+    border-left: 3px solid var(--ink);
+  }
+}
+
 .choices {
   display: flex;
   flex-direction: column;
