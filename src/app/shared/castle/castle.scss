@@ -30,17 +30,69 @@ svg {
   stroke-width: 3;
 }
 
-.windows {
-  animation: flicker 4s ease-in-out infinite;
+// Candlelight spilling out of each window onto the dark stone.
+.window {
+  fill: var(--bone);
+  filter: drop-shadow(0 0 3px rgba(255, 244, 214, 0.9)) drop-shadow(0 0 9px rgba(255, 244, 214, 0.45));
 }
 
-@keyframes flicker {
+// Thin ink bars, so each window reads as glass with a light behind it.
+.glazing {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.6;
+}
+
+// Different lengths and start points, so each room has its own candle.
+@media (prefers-reduced-motion: no-preference) {
+  .window-left {
+    animation: candle 3.3s ease-in-out infinite;
+  }
+
+  .window-middle {
+    animation: candle 4.6s ease-in-out -1.2s infinite;
+  }
+
+  .window-right {
+    animation: candle 3.9s ease-in-out -2.5s infinite;
+  }
+}
+
+@keyframes candle {
   0%,
   100% {
     opacity: 1;
   }
 
-  50% {
-    opacity: 0.6;
+  12% {
+    opacity: 0.82;
+  }
+
+  18% {
+    opacity: 0.97;
+  }
+
+  31% {
+    opacity: 0.7;
+  }
+
+  37% {
+    opacity: 0.92;
+  }
+
+  55% {
+    opacity: 0.78;
+  }
+
+  63% {
+    opacity: 1;
+  }
+
+  82% {
+    opacity: 0.74;
+  }
+
+  88% {
+    opacity: 0.95;
   }
 }

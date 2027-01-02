@@ -22,11 +22,12 @@
     <rect x="396" y="138" width="14" height="14" />
     <path d="M0 280 L0 250 Q120 225 260 248 Q380 266 470 240 Q540 222 600 238 L600 280 Z" />
   </g>
-  <g class="bone windows">
-    <rect x="138" y="120" width="12" height="22" />
-    <rect x="294" y="80" width="12" height="26" />
-    <rect x="448" y="130" width="12" height="22" />
+  <g class="windows">
+    <rect class="window window-left" x="138" y="120" width="12" height="22" />
+    <rect class="window window-middle" x="294" y="80" width="12" height="26" />
+    <rect class="window window-right" x="448" y="130" width="12" height="22" />
   </g>
+  <path class="glazing" d="M144 120 V142 M138 129 H150 M300 80 V106 M294 91 H306 M454 130 V152 M448 139 H460" />
   <path class="bone" d="M270 280 L270 228 Q300 200 330 228 L330 280 Z" />
   <path class="ink-stroke" fill="none" d="M270 280 L270 228 Q300 200 330 228 L330 280" />
 </svg>
