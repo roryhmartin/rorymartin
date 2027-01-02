@@ -8,5 +8,16 @@
         <li>{{ skill }}</li>
       }
     </ul>
+    <ul class="contact">
+      <li>
+        <a [href]="'mailto:' + email" aria-label="Email" title="Email"><app-contact-icon name="email" /></a>
+      </li>
+      @for (link of socialLinks; track link.name) {
+        <li>
+          <a [href]="link.href" target="_blank" rel="noopener" [attr.aria-label]="link.name + ' (opens in a new tab)'"
+            [title]="link.name"><app-contact-icon [name]="link.icon" /></a>
+        </li>
+      }
+    </ul>
   </div>
 </section>
