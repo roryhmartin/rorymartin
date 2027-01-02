@@ -1,0 +1,87 @@
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 52px;
+  padding: 10px 18px;
+  border: 2px solid var(--ink);
+  background: var(--bone);
+  color: var(--ink);
+  font-size: var(--text-size);
+  text-decoration: none;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+
+  &:hover,
+  &:focus-visible {
+    background: var(--ink);
+    color: var(--bone);
+  }
+
+  // Focused text turns bone, which would make the ring vanish on a bone card. Keep it ink.
+  &:focus-visible {
+    outline-color: var(--ink);
+  }
+}
+
+.choice-label {
+  flex: 0 0 auto;
+  min-width: 80px;
+  font-family: var(--font-sc);
+}
+
+// .ink-button-light is the bone version.
+.ink-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 22px;
+  border: 2px solid var(--ink);
+  background: var(--ink);
+  color: var(--bone);
+  font-family: var(--font-sc);
+  font-size: 18px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  cursor: pointer;
+
+  &:hover,
+  &:focus-visible {
+    background: var(--bone);
+    color: var(--ink);
+  }
+
+  &:focus-visible {
+    outline-color: var(--ink);
+  }
+}
+
+.ink-button-light {
+  background: var(--bone);
+  color: var(--ink);
+
+  &:hover,
+  &:focus-visible {
+    background: var(--ink);
+    color: var(--bone);
+  }
+}
+
+.tag {
+  display: inline-block;
+  padding: 2px 10px;
+  border: 2px solid currentColor;
+  font-family: var(--font-sc);
+  font-size: 15px;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}

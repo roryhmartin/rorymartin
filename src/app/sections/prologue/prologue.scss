@@ -1,0 +1,46 @@
+:host {
+  display: flex;
+  flex-direction: column;
+}
+
+// The rule between castle and text sits on the text, not the castle, so the castle's
+// overflow trim happens at its true bottom edge.
+.body {
+  border-top: 3px solid var(--ink);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: clamp(20px, 3vw, 30px);
+
+  p {
+    margin: 0;
+    line-height: 1.6;
+  }
+}
+
+.label {
+  font-size: 16px;
+  font-weight: normal;
+  letter-spacing: 2px;
+}
+
+// Drop cap. ::first-letter keeps the sentence whole for screen readers.
+.greeting {
+  font-size: 21px;
+
+  &::first-letter {
+    float: left;
+    margin: 6px 10px 0 0;
+    font-family: var(--font-display);
+    font-size: 74px;
+    font-weight: 900;
+    line-height: 0.8;
+  }
+}
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 4px;
+}

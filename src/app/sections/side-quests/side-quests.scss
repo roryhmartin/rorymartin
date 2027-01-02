@@ -1,0 +1,33 @@
+section {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+// The 5px padding leaves room for each card's outer rule.
+.quests {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  gap: 32px;
+  margin: 0;
+  padding: 5px;
+  list-style: none;
+
+  li {
+    display: flex;
+  }
+}
+
+.quest {
+  display: flex;
+  flex: 1;
+  text-decoration: none;
+}
+
+.quest-link {
+  &:hover,
+  &:focus-visible {
+    outline: 3px solid var(--bone);
+    outline-offset: 8px;
+  }
+}

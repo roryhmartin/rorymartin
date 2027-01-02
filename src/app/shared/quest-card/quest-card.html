@@ -1,0 +1,12 @@
+<div class="plate {{ quest().texture }}" aria-hidden="true"></div>
+
+<div class="body">
+  <h3 class="display name">
+    {{ quest().name }}
+    @if (quest().href) {
+      <span class="visually-hidden">(opens in a new tab)</span>
+    }
+  </h3>
+  <p>{{ quest().description }}</p>
+  <span class="sc stack">{{ quest().stack }}</span>
+</div>

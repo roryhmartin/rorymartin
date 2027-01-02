@@ -1,0 +1,19 @@
+<section id="side-quests" aria-labelledby="side-quests-heading">
+  <app-chapter-heading headingId="side-quests-heading" appReveal>III · Side Quests</app-chapter-heading>
+
+  <ul class="quests">
+    @for (quest of quests; track quest.name) {
+      <li appReveal>
+        @if (quest.href) {
+          <a class="card lift quest quest-link" [href]="quest.href" target="_blank" rel="noopener">
+            <app-quest-card [quest]="quest" />
+          </a>
+        } @else {
+          <article class="card lift quest">
+            <app-quest-card [quest]="quest" />
+          </article>
+        }
+      </li>
+    }
+  </ul>
+</section>

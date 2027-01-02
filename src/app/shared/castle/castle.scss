@@ -1,0 +1,46 @@
+// Same shape as the drawing at every width, so the whole castle and moon always show.
+:host {
+  position: relative;
+  display: block;
+  aspect-ratio: 600 / 280;
+  overflow: hidden;
+  background-color: var(--bone);
+}
+
+// 1px taller than the box, which overflow: hidden trims. When scaling lands on a
+// fraction of a pixel this stops a sliver of sky showing beneath the ground.
+svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: calc(100% + 1px);
+}
+
+.ink {
+  fill: var(--ink);
+}
+
+.bone {
+  fill: var(--bone);
+}
+
+.ink-stroke {
+  stroke: var(--ink);
+  stroke-width: 3;
+}
+
+.windows {
+  animation: flicker 4s ease-in-out infinite;
+}
+
+@keyframes flicker {
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.6;
+  }
+}

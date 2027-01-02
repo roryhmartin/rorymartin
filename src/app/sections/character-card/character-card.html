@@ -1,0 +1,31 @@
+<header class="banner">
+  <h2 class="display name">The Developer</h2>
+  <span class="sc">Character sheet</span>
+</header>
+
+<app-knight class="portrait" />
+
+<dl class="stats">
+  @for (stat of stats; track stat.name) {
+    <div>
+      <dt class="sc">{{ stat.name }}</dt>
+      <span class="leader" aria-hidden="true"></span>
+      <dd>{{ stat.value }}</dd>
+    </div>
+  }
+</dl>
+
+<ul class="traits">
+  @for (trait of traits; track trait.name) {
+    <li class="trait">
+      <app-die [face]="trait.score" aria-hidden="true" />
+      <span class="trait-text">
+        <span class="sc trait-name">{{ trait.name }} <span class="visually-hidden">{{ trait.score }} of 6</span></span>
+        <em>{{ trait.description }}</em>
+      </span>
+    </li>
+  }
+</ul>
+
+<!-- The space sits inside the span: Angular strips whitespace-only text between elements. -->
+<p class="ability"><span class="sc">Ability · Fault Finder. </span><em>Once per day, trace any bug back to its source.</em></p>

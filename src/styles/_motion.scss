@@ -1,0 +1,31 @@
+// Movement. Everything here only runs when the visitor has not asked for reduced motion.
+@media (prefers-reduced-motion: no-preference) {
+  // Cards lift off the page on hover, leaving a printed shadow behind.
+  .lift {
+    transition:
+      transform 0.25s ease,
+      box-shadow 0.25s ease;
+
+    &:hover {
+      transform: translate(-4px, -4px);
+      box-shadow:
+        0 0 0 2px var(--bone),
+        0 0 0 5px var(--ink),
+        9px 9px 0 5px var(--dim);
+    }
+  }
+
+  // Set by the appReveal directive: hidden slightly lower, then risen into place.
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition:
+      opacity 0.7s ease,
+      transform 0.7s ease;
+  }
+
+  .reveal.revealed {
+    opacity: 1;
+    transform: none;
+  }
+}

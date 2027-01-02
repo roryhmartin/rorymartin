@@ -1,0 +1,29 @@
+<section id="past-deeds" aria-labelledby="past-deeds-heading">
+  <app-chapter-heading headingId="past-deeds-heading" appReveal>I · Past Deeds</app-chapter-heading>
+
+  <div class="jobs">
+    @for (job of jobs; track job.id) {
+      <app-job-card class="card lift" [job]="job" appReveal />
+    }
+  </div>
+
+  <h3 class="tomes-heading" appReveal>
+    <span class="display">Tomes of Learning</span>
+    <span class="rule" aria-hidden="true"></span>
+  </h3>
+
+  <ul class="tomes">
+    @for (tome of tomes; track tome.name) {
+      <li class="card lift tome" appReveal>
+        <div class="plate {{ tome.texture }}">
+          <span class="sc grade">{{ tome.grade }}</span>
+        </div>
+        <div class="tome-body">
+          <span class="sc">{{ tome.where }}</span>
+          <h4 class="display tome-name">{{ tome.name }}</h4>
+          <p>{{ tome.note }}</p>
+        </div>
+      </li>
+    }
+  </ul>
+</section>

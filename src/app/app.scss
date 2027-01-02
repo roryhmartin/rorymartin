@@ -1,0 +1,4 @@
+// Focus lands here from the skip link; no ring needed on the whole page.
+main:focus {
+  outline: none;
+}

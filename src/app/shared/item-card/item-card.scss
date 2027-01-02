@@ -1,0 +1,45 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 190px;
+}
+
+// Fixed height so glyphs line up across a row even when flavour text wraps.
+.plate {
+  display: flex;
+  flex: 0 0 100px;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 3px solid var(--ink);
+}
+
+.glyph {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  border: 2px solid var(--ink);
+  background: var(--bone);
+  font-size: 28px;
+}
+
+.body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 12px;
+}
+
+.name {
+  margin: 0;
+  font-family: var(--font-sc);
+  font-size: 19px;
+  font-weight: normal;
+  letter-spacing: 0;
+}
+
+.flavour {
+  font-size: 15px;
+}

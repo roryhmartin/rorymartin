@@ -1,0 +1,18 @@
+<app-castle class="hatch" />
+
+<div class="body">
+  <h2 class="sc label">Prologue</h2>
+  <p class="greeting">{{ greeting() }}</p>
+  <p>
+    Once a 3D artist, then a tradesman, Rory is now a software developer at the Department for
+    Education, and has escaped more than one dark castle. Before you lie three passages.
+  </p>
+  <nav class="choices" aria-label="Choose a passage">
+    @for (choice of choices; track choice.href) {
+      <a class="choice" [href]="choice.href">
+        <span class="choice-label">{{ choice.turn }}</span>
+        <span>{{ choice.text }}</span>
+      </a>
+    }
+  </nav>
+</div>

@@ -1,0 +1,19 @@
+<section class="card notice" aria-labelledby="notice-heading">
+  <div class="head">
+    <span class="sc label">Notice board</span>
+    <h2 id="notice-heading" class="title">Developer for hire</h2>
+    <p>Seeks a worthy quest. Reward: one very good colleague.</p>
+    <a class="ink-button" [href]="'mailto:' + email">Send word · email</a>
+  </div>
+
+  <ul class="points" aria-label="What he brings">
+    @for (point of points; track point) {
+      <li>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <path d="M4 12l5 5L20 6" />
+        </svg>
+        <span>{{ point }}</span>
+      </li>
+    }
+  </ul>
+</section>

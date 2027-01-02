@@ -1,0 +1,20 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(56px, 8vw, 90px);
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: clamp(36px, 6vw, 70px) var(--gutter) 90px;
+}
+
+.opening {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 32px;
+}
+
+.prologue {
+  flex: 1.6 1 520px;
+  min-width: 0;
+}

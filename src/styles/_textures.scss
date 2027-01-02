@@ -1,0 +1,40 @@
+// Lines are ink unless --texture is set (or .texture-bone is added) for use on ink.
+.hatch,
+.hatch-dense,
+.crosshatch,
+.stipple {
+  --line-colour: var(--texture, var(--ink));
+}
+
+.texture-bone {
+  --texture: var(--bone);
+}
+
+.hatch {
+  background-image: repeating-linear-gradient(135deg, var(--line-colour) 0 1px, transparent 1px 5px);
+}
+
+.hatch-dense {
+  background-image: repeating-linear-gradient(135deg, var(--line-colour) 0 1.5px, transparent 1.5px 3.5px);
+}
+
+.crosshatch {
+  background-image:
+    repeating-linear-gradient(45deg, var(--line-colour) 0 1px, transparent 1px 5px),
+    repeating-linear-gradient(135deg, var(--line-colour) 0 1px, transparent 1px 5px);
+}
+
+.stipple {
+  background-image: radial-gradient(var(--line-colour) 0.8px, transparent 1.1px);
+  background-size: 5px 5px;
+}
+
+// Double-ruled card: the border is the inner rule, the shadows add a bone gap and an outer rule.
+.card {
+  background: var(--bone);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  box-shadow:
+    0 0 0 2px var(--bone),
+    0 0 0 5px var(--ink);
+}

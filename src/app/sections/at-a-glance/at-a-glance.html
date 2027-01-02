@@ -1,0 +1,20 @@
+<section class="card glance" aria-labelledby="glance-heading">
+  <div class="about">
+    <h2 id="glance-heading" class="label">At a glance</h2>
+    <p>{{ summary }}</p>
+    <ul class="tag-list" aria-label="Main skills">
+      @for (skill of skills; track skill) {
+        <li class="tag">{{ skill }}</li>
+      }
+    </ul>
+  </div>
+
+  <ul class="contact">
+    <li><a class="ink-button" [href]="'mailto:' + email">Email</a></li>
+    @for (link of socialLinks; track link.name) {
+      <li>
+        <a class="ink-button ink-button-light" [href]="link.href" target="_blank" rel="noopener">{{ link.name }}<span class="visually-hidden"> (opens in a new tab)</span></a>
+      </li>
+    }
+  </ul>
+</section>

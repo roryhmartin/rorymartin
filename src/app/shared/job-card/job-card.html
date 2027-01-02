@@ -1,0 +1,36 @@
+<header class="banner">
+  <h3 class="display org">{{ job().org }}</h3>
+  <span class="sc">{{ job().era }}</span>
+</header>
+
+<div class="plate {{ job().texture }}">
+  <span class="display-light title">{{ job().title }}</span>
+</div>
+
+<div class="body">
+  <p>{{ job().intro }}</p>
+
+  <!-- Hidden rather than removed, so the points stay in the prerendered HTML. -->
+  <ul class="points" [id]="pointsId()" [hidden]="!open()">
+    @for (point of job().points; track point) {
+      <li>
+        <svg class="bullet" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+          <rect x="1.5" y="1.5" width="15" height="15" rx="3" />
+          <circle cx="9" cy="9" r="2.4" />
+        </svg>
+        <span>{{ point }}</span>
+      </li>
+    }
+  </ul>
+
+  <ul class="tag-list" aria-label="Skills">
+    @for (skill of job().skills; track skill) {
+      <li class="tag">{{ skill }}</li>
+    }
+  </ul>
+
+  <button type="button" class="ink-button toggle" [attr.aria-expanded]="open()"
+    [attr.aria-controls]="pointsId()" (click)="toggle()">
+    {{ open() ? 'Close the card' : 'Read the card' }}<span class="visually-hidden"> for {{ job().org }}</span>
+  </button>
+</div>

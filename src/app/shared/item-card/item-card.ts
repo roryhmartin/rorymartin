@@ -1,0 +1,14 @@
+import { Component, input } from '@angular/core';
+import { Texture } from '../../data/models/texture';
+
+@Component({
+  selector: 'app-item-card',
+  templateUrl: './item-card.html',
+  styleUrl: './item-card.scss',
+})
+export class ItemCard {
+  readonly name = input.required<string>();
+  readonly glyph = input.required<string>();
+  readonly flavour = input.required<string>();
+  readonly texture = input<Texture>('hatch');
+}

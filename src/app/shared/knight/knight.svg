@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-labelledby="knight-title"><title id="knight-title">Ink drawing of a knight in a close helm with a greatsword on his back, under a moon marked with a code-bracket rune</title><defs>
+<pattern id="kh" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect style="fill: var(--ink)" width="1.7" height="6"/></pattern>
+<pattern id="khl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect style="fill: var(--ink)" width="1.1" height="9"/></pattern>
+<pattern id="kx" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect style="fill: var(--ink)" width="1.4" height="5"/><rect style="fill: var(--ink)" width="5" height="1.4"/></pattern>
+<pattern id="mail" width="8" height="7" patternUnits="userSpaceOnUse"><path style="stroke: var(--ink)" d="M0 7 Q4 1 8 7" fill="none" stroke-width="1.4"/><path style="stroke: var(--ink)" d="M-4 3.5 Q0 -2.5 4 3.5 M4 3.5 Q8 -2.5 12 3.5" fill="none" stroke-width="1.4"/></pattern>
+<pattern id="scale" width="16" height="12" patternUnits="userSpaceOnUse"><path style="stroke: var(--ink)" d="M0 12 Q8 0 16 12" fill="none" stroke-width="1.8"/><path style="stroke: var(--ink)" d="M-8 6 Q0 -6 8 6 M8 6 Q16 -6 24 6" fill="none" stroke-width="1.8"/></pattern>
+<!-- Fades the sky hatching out behind the knight instead of ending in a hard line. -->
+<linearGradient id="skyFadeGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.55" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<mask id="skyFade"><rect width="400" height="420" fill="url(#skyFadeGrad)"/></mask>
+<clipPath id="helmR"><rect x="200" y="0" width="200" height="500"/></clipPath>
+</defs><g transform="translate(400 0) scale(-1 1)"><rect style="fill: var(--bone)" width="400" height="500"/><rect width="400" height="420" fill="url(#khl)" mask="url(#skyFade)"/><circle style="fill: var(--bone); stroke: var(--ink)" cx="92" cy="84" r="56" stroke-width="4"/><circle style="stroke: var(--ink)" cx="92" cy="84" r="46" fill="none" stroke-width="1.5" stroke-dasharray="2 7"/><g transform="translate(57.2 49.2) scale(0.58)" opacity=".88"><path style="stroke: var(--ink)" d="M36 30 L12 60 L36 90" fill="none" stroke-width="5" stroke-linejoin="miter"/>
+<path style="stroke: var(--ink)" d="M84 30 L108 60 L84 90" fill="none" stroke-width="5" stroke-linejoin="miter"/>
+<path style="fill: var(--ink)" d="M60 7 L65 11 L65 17 L60 21 L55 17 L55 11 Z"/>
+<path style="stroke: var(--ink)" d="M60 21 L60 32" stroke-width="5"/>
+<path style="stroke: var(--ink)" d="M42 33 L78 33" stroke-width="5"/>
+<path style="fill: var(--ink)" d="M54 36 L66 36 L66 96 L60 112 L54 96 Z"/></g><g transform="translate(288 214) rotate(27.8) translate(-296 -292)"><path style="fill: var(--ink); stroke: var(--ink)" d="M 324 298 L 268 298 L 270 340 L 278 348 L 270 356 L 271 440 L 280 450 L 272 460 L 272 500 L 320 500 L 321 470 L 312 460 L 322 450 L 323 400 L 314 390 L 323 380 Z" stroke-width="14" stroke-linejoin="round"/><path style="fill: var(--bone); stroke: var(--bone)" d="M 324 298 L 268 298 L 270 340 L 278 348 L 270 356 L 271 440 L 280 450 L 272 460 L 272 500 L 320 500 L 321 470 L 312 460 L 322 450 L 323 400 L 314 390 L 323 380 Z" stroke-width="3" stroke-linejoin="round"/><path d="M 324 298 L 268 298 L 270 340 L 278 348 L 270 356 L 271 440 L 280 450 L 272 460 L 272 500 L 320 500 L 321 470 L 312 460 L 322 450 L 323 400 L 314 390 L 323 380 Z" fill="url(#khl)"/>
+<path d="M 324 298 L 296 298 L 296 500 L 320 500 L 321 470 L 312 460 L 322 450 L 323 400 L 314 390 L 323 380 Z" fill="url(#kx)"/>
+<path style="stroke: var(--ink)" d="M 296 310 L 296 500" stroke-width="3.5"/><path style="stroke: var(--ink)" d="M 305 316 L 305 500" stroke-width="1.5"/><path style="stroke: var(--ink)" d="M 287 316 L 287 500" stroke-width="1.5"/>
+<path style="fill: var(--ink)" d="M 312 298 L 280 298 L 284 316 L 308 316 Z"/>
+<path style="fill: var(--ink)" d="M 362 270 Q 366 300 342 298 L 250 298 Q 226 300 230 270 L 240 268 Q 242 286 256 286 L 336 286 Q 350 286 352 268 Z"/>
+<rect style="fill: var(--ink)" x="286" y="176" width="20" height="112"/>
+<g style="stroke: var(--bone)" stroke-width="2"><path d="M 306 194 L 286 188"/><path d="M 306 210 L 286 204"/><path d="M 306 226 L 286 220"/><path d="M 306 242 L 286 236"/><path d="M 306 258 L 286 252"/><path d="M 306 274 L 286 268"/></g>
+<path style="fill: var(--ink)" d="M 312 178 L 280 178 L 286 168 L 306 168 Z"/>
+</g><g transform="translate(55 -62.4)"><path style="fill: var(--ink); stroke: var(--ink)" d="M296 142 L309 149.5 L309 164.5 L296 172 L283 164.5 L283 149.5 Z" stroke-width="3" stroke-linejoin="round"/>
+<path style="fill: var(--bone)" d="M296 148 L304 162 L288 162 Z"/></g><path style="fill: var(--ink)" d="M24 500 L40 380 Q56 306 130 294 L270 294 Q344 306 360 380 L376 500 Z"/>
+<g style="stroke: var(--bone)" stroke-width="2" fill="none" opacity=".55"><path d="M48 420 Q54 460 50 500"/></g>
+<path style="fill: var(--bone); stroke: var(--ink)" d="M116 318 Q200 294 284 318 L296 500 L104 500 Z" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200 302 Q244 304 284 318 L296 500 L200 500 Z" fill="url(#khl)"/>
+<path d="M236 330 Q262 400 270 500 L296 500 L284 318 Z" fill="url(#kh)"/>
+<path style="stroke: var(--ink)" d="M200 300 L200 500" stroke-width="3"/>
+<g style="stroke: var(--ink)" fill="none" stroke-width="3.5"><path d="M108 452 Q200 432 292 452"/><path d="M106 476 Q200 456 294 476"/></g>
+<g style="fill: var(--ink)"><circle cx="124" cy="446" r="3"/><circle cx="276" cy="446" r="3"/></g>
+<path style="fill: var(--ink)" d="M200 356 L207 372 L230 360 L219 384 L231 393 L211 396 L206 424 L200 434 L194 424 L189 396 L169 393 L181 384 L170 360 L193 372 Z"/>
+<path style="fill: var(--bone); stroke: var(--ink)" d="M46 404 Q40 312 130 290 Q168 294 168 332 Q166 374 152 396 Q100 386 46 404 Z" stroke-width="5" stroke-linejoin="round"/>
+<path style="fill: var(--bone); stroke: var(--ink)" d="M 354 404 Q 360 312 270 290 Q 232 294 232 332 Q 234 374 248 396 Q 300 386 354 404 Z" stroke-width="5" stroke-linejoin="round"/>
+<path d="M 354 404 Q 360 312 270 290 Q 232 294 232 332 Q 234 374 248 396 Q 300 386 354 404 Z" fill="url(#kh)"/>
+<path style="stroke: var(--ink)" d="M50 350 Q96 326 164 334" fill="none" stroke-width="3.5"/>
+<path style="stroke: var(--ink)" d="M 350 350 Q 304 326 236 334" fill="none" stroke-width="3.5"/>
+<path style="stroke: var(--ink)" d="M48 374 Q100 354 160 362" fill="none" stroke-width="3.5"/>
+<path style="stroke: var(--ink)" d="M 352 374 Q 300 354 240 362" fill="none" stroke-width="3.5"/>
+<path style="stroke: var(--ink)" d="M70 320 Q100 302 140 300" fill="none" stroke-width="2"/>
+<g style="fill: var(--ink)"><circle cx="120" cy="306" r="3.5"/><circle cx="280" cy="306" r="3.5"/><circle cx="66" cy="336" r="3.5"/><circle cx="334" cy="336" r="3.5"/><circle cx="150" cy="340" r="3.5"/><circle cx="250" cy="340" r="3.5"/></g>
+<path style="fill: var(--bone); stroke: var(--ink)" d="M104 298 L296 298 L312 320 Q200 336 88 320 Z" stroke-width="4" stroke-linejoin="round"/>
+<clipPath id="ccl0"><path d="M104 298 L296 298 L312 320 Q200 336 88 320 Z"/></clipPath>
+<rect x="200" y="0" width="140" height="400" fill="url(#kh)" clip-path="url(#ccl0)"/>
+<rect x="246" y="0" width="100" height="400" fill="url(#kx)" clip-path="url(#ccl0)"/>
+<g style="fill: var(--ink)"><circle cx="108" cy="312" r="2.6"/><circle cx="142" cy="321" r="2.6"/><circle cx="176" cy="325" r="2.6"/><circle cx="224" cy="325" r="2.6"/><circle cx="258" cy="321" r="2.6"/><circle cx="292" cy="312" r="2.6"/></g>
+<path style="fill: var(--bone); stroke: var(--ink)" d="M128 280 L272 280 L284 298 L116 298 Z" stroke-width="4" stroke-linejoin="round"/>
+<clipPath id="ccl1"><path d="M128 280 L272 280 L284 298 L116 298 Z"/></clipPath>
+<rect x="200" y="0" width="140" height="400" fill="url(#kh)" clip-path="url(#ccl1)"/>
+<rect x="246" y="0" width="100" height="400" fill="url(#kx)" clip-path="url(#ccl1)"/>
+<g style="fill: var(--ink)"><circle cx="132" cy="289" r="2.6"/><circle cx="268" cy="289" r="2.6"/></g>
+<path style="fill: var(--bone); stroke: var(--ink)" d="M150 262 L250 262 L258 280 L142 280 Z" stroke-width="4" stroke-linejoin="round"/>
+<clipPath id="ccl2"><path d="M150 262 L250 262 L258 280 L142 280 Z"/></clipPath>
+<rect x="200" y="0" width="140" height="400" fill="url(#kh)" clip-path="url(#ccl2)"/>
+<rect x="246" y="0" width="100" height="400" fill="url(#kx)" clip-path="url(#ccl2)"/>
+<g style="fill: var(--ink)"><circle cx="154" cy="271" r="2.6"/><circle cx="246" cy="271" r="2.6"/></g>
+<path style="stroke: var(--ink)" d="M96 314 Q200 332 304 314" fill="none" stroke-width="2" stroke-dasharray="3 3"/>
+<g transform="translate(24 34.8) scale(0.88)">
+<path style="fill: var(--bone); stroke: var(--ink)" d="M136 258 L134 150 Q136 80 200 72 Q264 80 266 150 L264 258 Z" stroke-width="5" stroke-linejoin="round"/>
+<clipPath id="cclh"><path d="M136 258 L134 150 Q136 80 200 72 Q264 80 266 150 L264 258 Z"/></clipPath>
+<rect x="200" y="0" width="140" height="400" fill="url(#kh)" clip-path="url(#cclh)"/>
+<rect x="246" y="0" width="100" height="400" fill="url(#kx)" clip-path="url(#cclh)"/>
+<path style="fill: var(--bone); stroke: var(--ink)" d="M192 150 L190 80 Q192 58 200 54 Q208 58 210 80 L208 150 Z" stroke-width="4" stroke-linejoin="round"/>
+<clipPath id="cclc"><path d="M192 150 L190 80 Q192 58 200 54 Q208 58 210 80 L208 150 Z"/></clipPath>
+<rect x="200" y="0" width="140" height="400" fill="url(#kh)" clip-path="url(#cclc)"/>
+<rect x="246" y="0" width="100" height="400" fill="url(#kx)" clip-path="url(#cclc)"/>
+<path style="fill: var(--bone); stroke: var(--ink)" d="M136 160 L200 178 L264 160 L266 250 Q200 278 134 250 Z" stroke-width="5" stroke-linejoin="round"/>
+<clipPath id="ccllo"><path d="M136 160 L200 178 L264 160 L266 250 Q200 278 134 250 Z"/></clipPath>
+<rect x="200" y="0" width="140" height="400" fill="url(#kh)" clip-path="url(#ccllo)"/>
+<rect x="246" y="0" width="100" height="400" fill="url(#kx)" clip-path="url(#ccllo)"/>
+<path style="stroke: var(--ink)" d="M200 178 L200 276" stroke-width="3"/>
+<g style="stroke: var(--ink)" stroke-width="3" stroke-linecap="round"><path d="M156 194 L170 200"/><path d="M156 206 L170 212"/><path d="M156 218 L170 224"/><path d="M156 230 L170 236"/></g>
+<path style="fill: var(--ink)" d="M140 156 L200 172 L260 156 L260 166 L200 182 L140 166 Z"/>
+<path style="fill: var(--bone); stroke: var(--ink)" d="M136 128 L200 120 L264 128 L264 150 L200 168 L136 150 Z" stroke-width="5" stroke-linejoin="round"/>
+<clipPath id="cclup"><path d="M136 128 L200 120 L264 128 L264 150 L200 168 L136 150 Z"/></clipPath>
+<rect x="200" y="0" width="140" height="400" fill="url(#kh)" clip-path="url(#cclup)"/>
+<rect x="246" y="0" width="100" height="400" fill="url(#kx)" clip-path="url(#cclup)"/>
+<path style="stroke: var(--ink)" d="M144 134 L200 128 L256 134" fill="none" stroke-width="1.6"/>
+<path style="fill: var(--ink)" d="M126 152 L136 150 L136 158 L126 160 Z"/>
+</g></g><clipPath id="halfHeart"><rect x="0" y="0" width="8" height="16"/></clipPath>
+<g transform="translate(34 462)"><path style="fill: var(--bone)" d="M0 4 Q0 0 4 0 Q7 0 8 3 Q9 0 12 0 Q16 0 16 4 Q16 9 8 15 Q0 9 0 4 Z"/></g>
+<g transform="translate(54 462)"><path style="fill: var(--bone)" d="M0 4 Q0 0 4 0 Q7 0 8 3 Q9 0 12 0 Q16 0 16 4 Q16 9 8 15 Q0 9 0 4 Z"/></g>
+<g transform="translate(74 462)"><path style="stroke: var(--bone)" d="M0 4 Q0 0 4 0 Q7 0 8 3 Q9 0 12 0 Q16 0 16 4 Q16 9 8 15 Q0 9 0 4 Z" fill="none" stroke-width="1.6"/><path style="fill: var(--bone)" d="M0 4 Q0 0 4 0 Q7 0 8 3 Q9 0 12 0 Q16 0 16 4 Q16 9 8 15 Q0 9 0 4 Z" clip-path="url(#halfHeart)"/></g><rect style="stroke: var(--ink)" x="6" y="6" width="388" height="488" fill="none" stroke-width="6"/><rect style="stroke: var(--ink)" x="15" y="15" width="370" height="470" fill="none" stroke-width="1.5"/></svg>

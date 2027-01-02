@@ -1,0 +1,14 @@
+// Black and bone only. Use --dim on ink backgrounds, never on bone (it fails contrast there).
+:root {
+  --ink: #0c0b0a;
+  --bone: #ece6d6;
+  --dim: #b9b2a0;
+
+  --font-display: 'Grenze Gotisch', serif;
+  --font-body: 'IM Fell English', serif;
+  --font-sc: 'IM Fell English SC', serif;
+
+  --text-size: 19px;
+  --page-width: 1120px;
+  --gutter: clamp(16px, 4vw, 28px);
+}
