@@ -4,6 +4,7 @@ import { INTRO_SKILLS, INTRO_STORY } from '../../data/intro';
 import { ContactIcon } from '../../shared/contact-icon/contact-icon';
 
 const LETTER_MS = 45;
+const RUNES_MS = 1600;
 
 export function greetingFor(hour: number): string {
   let partOfDay = 'evening';
@@ -30,12 +31,19 @@ export class Hero {
   // The greeting written so far, one letter at a time.
   protected readonly greeting = signal('');
 
+  // True while the runes sweep across the name, just after the greeting is written.
+  protected readonly casting = signal(false);
+
   private writingTimer?: ReturnType<typeof setInterval>;
+  private runesTimer?: ReturnType<typeof setTimeout>;
 
   constructor() {
     // The visitor's time of day is only known in the browser, not when the page is prerendered.
     afterNextRender(() => this.writeGreeting());
-    inject(DestroyRef).onDestroy(() => clearInterval(this.writingTimer));
+    inject(DestroyRef).onDestroy(() => {
+      clearInterval(this.writingTimer);
+      clearTimeout(this.runesTimer);
+    });
   }
 
   private writeGreeting(): void {
@@ -52,7 +60,13 @@ export class Hero {
       this.greeting.set(fullGreeting.slice(0, letters));
       if (letters === fullGreeting.length) {
         clearInterval(this.writingTimer);
+        this.castRunes();
       }
     }, LETTER_MS);
+  }
+
+  private castRunes(): void {
+    this.casting.set(true);
+    this.runesTimer = setTimeout(() => this.casting.set(false), RUNES_MS);
   }
 }
