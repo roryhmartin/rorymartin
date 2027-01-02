@@ -7,62 +7,6 @@
   padding: clamp(36px, 6vw, 70px) var(--gutter) 90px;
 }
 
-.title {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-  text-align: center;
-
-  // Grenze Gotisch sits low in its line box, leaving empty space above the letters and
-  // little below. Shift the title up and add room underneath so the gaps either side match.
-  h1 {
-    margin: -0.12em 0 0.08em;
-    font-size: clamp(56px, 11vw, 124px);
-    line-height: 1;
-
-    // A gentle, uneven flicker, as if the title is lit by a candle.
-    @media (prefers-reduced-motion: no-preference) {
-      animation: candlelight 6s ease-in-out infinite;
-    }
-  }
-}
-
-@keyframes candlelight {
-  0%,
-  100% {
-    opacity: 1;
-    filter: drop-shadow(0 0 10px color-mix(in srgb, var(--bone) 12%, transparent));
-  }
-
-  18% {
-    opacity: 0.94;
-  }
-
-  21% {
-    opacity: 1;
-    filter: drop-shadow(0 0 14px color-mix(in srgb, var(--bone) 18%, transparent));
-  }
-
-  47% {
-    opacity: 0.97;
-  }
-
-  49% {
-    opacity: 0.9;
-    filter: drop-shadow(0 0 6px color-mix(in srgb, var(--bone) 8%, transparent));
-  }
-
-  52% {
-    opacity: 1;
-  }
-
-  78% {
-    opacity: 0.96;
-    filter: drop-shadow(0 0 12px color-mix(in srgb, var(--bone) 15%, transparent));
-  }
-}
-
 .opening {
   display: flex;
   flex-wrap: wrap;
@@ -78,10 +22,4 @@
 .character {
   flex: 1 1 300px;
   min-width: 0;
-}
-
-.kicker {
-  font-size: 18px;
-  letter-spacing: 3px;
-  color: var(--dim);
 }

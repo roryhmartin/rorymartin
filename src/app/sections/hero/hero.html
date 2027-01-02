@@ -1,0 +1,12 @@
+<section class="hero" aria-label="Introduction">
+  <div class="tale">
+    <h1 class="outline title">Rory Martin</h1>
+    <p class="sc tagline">writes software, fuelled by tea</p>
+    <p class="story">{{ story }}</p>
+    <ul class="skills" aria-label="Main skills">
+      @for (skill of skills; track skill) {
+        <li>{{ skill }}</li>
+      }
+    </ul>
+  </div>
+</section>
