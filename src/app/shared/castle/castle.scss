@@ -1,10 +1,8 @@
-// Same shape as the drawing, so wide spaces show the whole castle.
-// The minimum keeps it legible on phones (the sides are cropped instead).
+// Same shape as the drawing at every width, so the whole castle and moon always show.
 :host {
   position: relative;
   display: block;
   aspect-ratio: 600 / 280;
-  min-height: 200px;
   overflow: hidden;
   background-color: var(--bone);
 }
